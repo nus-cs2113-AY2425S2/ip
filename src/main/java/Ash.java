@@ -1,14 +1,8 @@
 public class Ash {
     public static void main(String[] args) {
-        /*String logo = " ____        _        \n"
-                + "|  _ \\ _   _| | _____ \n"
-                + "| | | | | | | |/ / _ \\\n"
-                + "| |_| | |_| |   <  __/\n"
-                + "|____/ \\__,_|_|\\_\\___|\n";
-                8?
-         */
-        System.out.println("Hello! I'm Ash");
-        System.out.println("HWhat can I do for you?");
-        System.out.println("Bye, Hope to see you again soon!");
+        String greeting = "Hello! I'm Ash\nWhat can I do for you";
+        String exit = "Bye, Hope to see you again soon!";
+        System.out.println(greeting);
+        System.out.println(exit);
     }
 }
