@@ -2,8 +2,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Ash {
-    //public static Task[] taskList = new Task[100];
-    public static TaskList taskList = new TaskList();
+    public static Task[] taskList = new Task[100];
     public static String border = "     ____________________________________________________________\n";
     public static String indent = "     ";
     public static int taskCount = 0;
@@ -26,8 +25,13 @@ public class Ash {
                     input = null;
                     break;
                 case "list":
+                    index = 0;
                     System.out.println(border);
-                    taskList.printList();
+                    while (index < taskCount) {
+                        System.out.print(indent + (index + 1) + ".");
+                        taskList[index].printTask();
+                        index++;
+                    }
                     System.out.println(border);
                     input = sc.nextLine();
                     break;
@@ -182,26 +186,6 @@ class ToDo extends Task {
     @Override
     void printTask() {
         System.out.println(type + isCompleted + " " + title);
-    }
-}
-
-class TaskList{
-    ArrayList<Task> taskList;
-
-    TaskList(){
-        taskList = new ArrayList<>();
-    }
-
-    void addTask(Task task){
-        taskList.add(task);
-    }
-
-    void printList(){
-        int index = 0;
-
-        for(Task task: taskList){
-            task.printTask();
-        }
     }
 }
 
