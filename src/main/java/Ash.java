@@ -1,7 +1,9 @@
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Ash {
-    public static Task[] taskList = new Task[100];
+    //public static Task[] taskList = new Task[100];
+    public static TaskList taskList = new TaskList();
     public static String border = "     ____________________________________________________________\n";
     public static String indent = "     ";
     public static int taskCount = 0;
@@ -24,33 +26,58 @@ public class Ash {
                     input = null;
                     break;
                 case "list":
-                    index = 0;
                     System.out.println(border);
-                    while (index < taskCount) {
-                        System.out.print(indent + (index + 1) + ".");
-                        taskList[index].printTask();
-                        index++;
-                    }
+                    taskList.printList();
                     System.out.println(border);
                     input = sc.nextLine();
                     break;
                 default:
                     if (input.startsWith("mark")) {
-                        handleMark(input);
+                        try {
+                            handleMark(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error handling mark. Please format your input as such: mark <task index>.\n" );
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("unmark")) {
-                        handleUnmark(input);
+                        try {
+                            handleUnmark(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error handling unmark. Please format your input as such: unmark <task index>.\n");
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("todo")) {
-                        createToDo(input);
-                    } else if(input.startsWith("deadline")) {
-                        createDeadline(input);
+                        try {
+                            createToDo(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating ToDo. Please format you input as such: todo <ToDo title>.\n");
+                            System.out.println(border);
+                        }
+                    } else if (input.startsWith("deadline")) {
+                        try {
+                            createDeadline(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating Deadline. Please format you input as such: deadline <Deadline title> / <Due date/time>.\n");
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("event")) {
-                        createEvent(input);
+                        try {
+                            createEvent(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating Event. Please format you input as such: event <Event title> / <Start date/time> / <End date/time>.\n");
+                            System.out.println(border);
+                        }
+                    } else {
+                        System.out.print(border + indent);
+                        System.out.println("Invalid command. Please input a valid command such as todo, deadline or event.");
+                        System.out.println(border);
                     }
-                    else {
-                        System.out.println(border + indent + "added: " + input + "\n" + border);
-                        taskList[taskCount] = new Task(input);
-                        taskCount++;
-                    }
+
                     input = sc.nextLine();
             }
         }
@@ -155,6 +182,26 @@ class ToDo extends Task {
     @Override
     void printTask() {
         System.out.println(type + isCompleted + " " + title);
+    }
+}
+
+class TaskList{
+    ArrayList<Task> taskList;
+
+    TaskList(){
+        taskList = new ArrayList<>();
+    }
+
+    void addTask(Task task){
+        taskList.add(task);
+    }
+
+    void printList(){
+        int index = 0;
+
+        for(Task task: taskList){
+            task.printTask();
+        }
     }
 }
 
