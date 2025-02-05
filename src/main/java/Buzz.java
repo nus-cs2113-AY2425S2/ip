@@ -5,11 +5,7 @@ public class Buzz {
     private static final Scanner scanner = new Scanner(System.in);
     public static final String NEW_LINE = System.lineSeparator();
     public static final String SPACE = "      ";
-    public static final String LOGO = " ____        _        \n"
-            + "|  _ \\ _   _| | _____ \n"
-            + "| | | | | | | |/ / _ \\\n"
-            + "| |_| | |_| |   <  __/\n"
-            + "|____/ \\__,_|_|\\_\\___|\n";
+    public static final int INDEX_OFFSET = 1;
 
 
     //Class-level variables
@@ -44,34 +40,15 @@ public class Buzz {
 
             case "event":
                 printLine(); // Prints a separator line
-
-                // Splitting the argument using "from" and "to"
-                String[] eventParts = argument.split(" from ", 2);
-                if (eventParts.length < 2) {
-                    System.out.println("Buzz: Please provide a valid event description with start and end time.");
-                    printLine();
-                    break;
-                }
-
-                String[] timeParts = eventParts[1].split(" to ", 2);
-                if (timeParts.length < 2) {
-                    System.out.println("Buzz: Please provide a valid end time using '/to'.");
-                    break;
-                }
-                addTask(new Event(eventParts[0], timeParts[0], timeParts[1]));
+                handleEvent(argument);
                 printLine();
                 break;
 
             case "deadline":
                 printLine();
-                String[] deadlineParts = argument.split(" by ", 2);
-                if (deadlineParts.length < 2) {
-                    System.out.println("Buzz: Please provide a valid deadline description with a due date.");
-                } else {
-                    addTask(new Deadline(deadlineParts[0], deadlineParts[1]));
-                    printLine();
-                    break;
-                }
+                handleDeadline(argument);
+                printLine();
+                break;
 
             case "list":
                 printLine();
@@ -133,17 +110,17 @@ public class Buzz {
     }
 
 
-    //Reworked listTasks method to use the toString method in the Task class
-    //Can just call tasks[i-1] instead of tasks[i-1].getDescription()
-    //System.out.println() will implicitly invoke the toString method
-    //If task and its subclasses have a toString method, it will be called, and the correctly formatted output will be printed
+    /*Reworked listTasks method to use the toString method in the Task class
+    Just call tasks[i-1] instead of tasks[i-1].getDescription()
+    System.out.println() will implicitly invoke the toString method
+    If task and its subclasses have a toString method, it will be called, and the correctly formatted output will be printed*/
     public static void listTasks() {
         if (taskCount == 0) {
             System.out.println("Buzz: You have no tasks in your list.");
         } else {
             System.out.println("Buzz: Here are the tasks in your list:");
             for (int i = 1; i <= taskCount; i += 1) {
-                System.out.println((i) + ". " + tasks[i - 1]);
+                System.out.println((i) + ". " + tasks[i - INDEX_OFFSET]);
             }
         }
     }
@@ -155,8 +132,7 @@ public class Buzz {
             if (taskNumber >= 0 && taskNumber < taskCount) {
                 tasks[taskNumber].markAsDone();
                 System.out.println("Buzz: I've marked this task as done, 1 less task to playing Brawl Stars!");
-                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as the overriden toString() of subclasses
-//                System.out.println("[" + tasks[taskNumber].getStatusIcon() + "] " + tasks[taskNumber].getDescription());
+                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
                 System.out.println("Buzz: Invalid task number!");
             }
@@ -171,14 +147,49 @@ public class Buzz {
             if (taskNumber >= 0 && taskNumber < taskCount) {
                 tasks[taskNumber].markAsUndone();
                 System.out.println("Buzz: OK, I've unmarked this task, ugh I guess u better do it now.");
-                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as the overriden toString() of subclasses
-//                System.out.println("[" + tasks[taskNumber].getStatusIcon() + "] " + tasks[taskNumber].getDescription());
+                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
                 System.out.println("Buzz: Invalid task number!");
             }
         } catch (NumberFormatException e) {
             System.out.println("Buzz: Please provide a valid task number.");
         }
+    }
+
+    public static void handleEvent(String argument) {
+        // Splitting the argument to extract the event description and time details
+        String[] eventDetails = argument.split(" from ", 2);
+        if (eventDetails.length < 2) {
+            System.out.println("Buzz: Please provide a valid event description with start and end time.");
+            printLine();
+            return;
+        }
+
+        String[] eventTimeRange = eventDetails[1].split(" to ", 2);
+        if (eventTimeRange.length < 2) {
+            System.out.println("Buzz: Please provide a valid end time using '/to'.");
+            return;
+        }
+
+        String eventDescription = eventDetails[0];
+        String startTime = eventTimeRange[0];
+        String endTime = eventTimeRange[1];
+
+        addTask(new Event(eventDescription, startTime, endTime));
+    }
+
+    public static void handleDeadline(String argument) {
+        // Splitting the argument to extract the task description and due date
+        String[] deadlineDetails = argument.split(" by ", 2);
+        if (deadlineDetails.length < 2) {
+            System.out.println("Buzz: Please provide a valid deadline description with a due date.");
+            return;
+        }
+
+        String taskDescription = deadlineDetails[0];
+        String dueDate = deadlineDetails[1];
+
+        addTask(new Deadline(taskDescription, dueDate));
     }
 }
 
