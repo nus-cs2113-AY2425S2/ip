@@ -1,3 +1,10 @@
+package buzz;
+
+import buzz.features.Deadline;
+import buzz.features.Event;
+import buzz.features.Task;
+import buzz.features.Todo;
+
 import java.util.Scanner;
 
 public class Buzz {
