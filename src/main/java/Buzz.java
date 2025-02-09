@@ -19,67 +19,78 @@ public class Buzz {
             System.out.print("You: ");
             String input = scanner.nextLine();
 
-            // Split the input into command and argument
-            String[] parts = input.split(" ", 2);  // Split into 2 parts: command and the rest
-            String command = parts[0].toLowerCase();  // Extract the command
-
-            String argument;
-            if (parts.length > 1) {
-                argument = parts[1].trim();
-            } else {
-                argument = "";
-            }
-
-            // Handle the command
-            switch (command) {
-            case "todo":
+            try {
+                ProcessInput(input);
+            } catch (Exception e) {
                 printLine();
-                addTask(new Todo(argument));
-                printLine();
-                break;
-
-            case "event":
-                printLine(); // Prints a separator line
-                handleEvent(argument);
-                printLine();
-                break;
-
-            case "deadline":
-                printLine();
-                handleDeadline(argument);
-                printLine();
-                break;
-
-            case "list":
-                printLine();
-                listTasks();
-                printLine();
-                break;
-            case "mark":
-                printLine();
-                markTaskAsDone(argument);
-                printLine();
-                break;
-            case "unmark":
-                printLine();
-                markTaskAsNotDone(argument);
-                printLine();
-                break;
-            case "bye":
-                printLine();
-                bye();
-                printLine();
-                return;  // Exit the method (and program)
-            default:
-                printLine();
-                echo(input);
-                System.out.println("Buzz: Try 'todo [task]', 'event [task]...[from]...[to]', 'deadline [task]...[by]', 'list', 'mark [number]', or 'unmark [number]!");
+                System.out.println(e.getMessage());
                 printLine();
             }
         }
     }
 
-    // Helper methods
+
+    // Helper Methods
+    public static void ProcessInput(String input) throws BuzzException {
+        // Split the input into command and argument
+        String[] parts = input.split(" ", 2);  // Split into 2 parts: command and the rest
+        String command = parts[0].toLowerCase();  // Extract the command
+
+        String argument;
+        if (parts.length > 1) {
+            argument = parts[1].trim();
+        } else {
+            argument = "";
+        }
+
+        // Handle the command
+        switch (command) {
+        case "todo":
+            if (argument.isEmpty()) {
+                throw new BuzzException("The description of a todo cannot be empty. Try: todo [task]");
+            }
+            printLine();
+            addTask(new Todo(argument));
+            printLine();
+            break;
+
+        case "event":
+            printLine(); // Prints a separator line
+            handleEvent(argument);
+            printLine();
+            break;
+
+        case "deadline":
+            printLine();
+            handleDeadline(argument);
+            printLine();
+            break;
+
+        case "list":
+            printLine();
+            listTasks();
+            printLine();
+            break;
+        case "mark":
+            printLine();
+            markTaskAsDone(argument);
+            printLine();
+            break;
+        case "unmark":
+            printLine();
+            markTaskAsNotDone(argument);
+            printLine();
+            break;
+        case "bye":
+            printLine();
+            bye();
+            printLine();
+            return;  // Exit the method (and program)
+        default:
+            throw new BuzzException("I don't recognize that command! Try 'list', 'todo [task]', 'event [task] from [start] to [end]', or 'deadline [task] by [date]'.");
+        }
+    }
+
     public static void echo(String input) {
         System.out.println("Buzz: " + input);
     }
@@ -99,14 +110,19 @@ public class Buzz {
     }
 
     //Using Polymorphism to add different types of tasks
-    public static void addTask(Task task) {
-        if (taskCount < 100) {
-            tasks[taskCount] = task;
-            taskCount += 1;
-            System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + taskCount + " tasks in the list.");
-        } else {
-            System.out.println("Buzz: Sorry, I can't add more tasks. My task list is full! Go play Brawl Stars or something.");
+    public static void addTask(Task task) throws BuzzException {
+        if (task == null) {
+            throw new BuzzException("Invalid task! Something went wrong while adding it.");
         }
+
+        if (taskCount >= 100) {
+            throw new BuzzException("Sorry, I can't add more tasks. My task list is full! Go play Brawl Stars or something.");
+        }
+
+        tasks[taskCount] = task;
+        taskCount++;
+
+        System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + taskCount + " tasks in the list.");
     }
 
 
@@ -126,7 +142,7 @@ public class Buzz {
     }
 
     //Added Features
-    public static void markTaskAsDone(String taskNumberStr) {
+    public static void markTaskAsDone(String taskNumberStr) throws BuzzException {
         try {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
             if (taskNumber >= 0 && taskNumber < taskCount) {
@@ -134,14 +150,16 @@ public class Buzz {
                 System.out.println("Buzz: I've marked this task as done, 1 less task to playing Brawl Stars!");
                 System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
-                System.out.println("Buzz: Invalid task number!");
+                throw new BuzzException("Invalid task number! Enter a number between 1 and " + taskCount);
+
             }
         } catch (NumberFormatException e) {
-            System.out.println("Buzz: Please provide a valid task number.");
+            throw new BuzzException("Please provide a valid task number.");
+
         }
     }
 
-    public static void markTaskAsNotDone(String taskNumberStr) {
+    public static void markTaskAsNotDone(String taskNumberStr) throws BuzzException {
         try {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
             if (taskNumber >= 0 && taskNumber < taskCount) {
@@ -149,28 +167,25 @@ public class Buzz {
                 System.out.println("Buzz: OK, I've unmarked this task, ugh I guess u better do it now.");
                 System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
-                System.out.println("Buzz: Invalid task number!");
+                throw new BuzzException("Invalid task number! Enter a number between 1 and " + taskCount);
             }
         } catch (NumberFormatException e) {
-            System.out.println("Buzz: Please provide a valid task number.");
+            //Catch block to handle NumberFormatException
+            throw new BuzzException("Please provide a valid task number.");
         }
     }
 
-    public static void handleEvent(String argument) {
+    public static void handleEvent(String argument) throws BuzzException {
         // Splitting the argument to extract the event description and time details
         String[] eventDetails = argument.split(" from ", 2);
         if (eventDetails.length < 2) {
-            System.out.println("Buzz: Please provide a valid event description with start and end time.");
-            printLine();
-            return;
+            throw new BuzzException("Invalid event format! Use: event [description] from [start time] to [end time]" + NEW_LINE);
         }
 
         String[] eventTimeRange = eventDetails[1].split(" to ", 2);
         if (eventTimeRange.length < 2) {
-            System.out.println("Buzz: Please provide a valid end time using '/to'.");
-            return;
+            throw new BuzzException("Invalid event format! Missing 'to [end time]'. Example: event Meeting from 2PM to 4PM" + NEW_LINE);
         }
-
         String eventDescription = eventDetails[0];
         String startTime = eventTimeRange[0];
         String endTime = eventTimeRange[1];
@@ -178,12 +193,11 @@ public class Buzz {
         addTask(new Event(eventDescription, startTime, endTime));
     }
 
-    public static void handleDeadline(String argument) {
+    public static void handleDeadline(String argument) throws BuzzException {
         // Splitting the argument to extract the task description and due date
         String[] deadlineDetails = argument.split(" by ", 2);
         if (deadlineDetails.length < 2) {
-            System.out.println("Buzz: Please provide a valid deadline description with a due date.");
-            return;
+            throw new BuzzException("Invalid deadline format! Use: deadline [description] by [due date]. Example: deadline Homework by Friday" + NEW_LINE);
         }
 
         String taskDescription = deadlineDetails[0];
