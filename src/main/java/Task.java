@@ -1,0 +1,30 @@
+// task class representing a task with description and done status
+public class Task {
+    protected String description;
+    protected boolean isDone;
+
+    // constructor to initialize task with description and default done status
+    public Task(String description) {
+        this.description = description;
+        this.isDone = false;
+    }
+
+    public String getStatusIcon() {
+        return (isDone ? "X" : " ");
+    }
+
+    public void markAsDone() {
+        this.isDone = true;
+    }
+
+    public void markAsNotDone() {
+        this.isDone = false;
+    }
+
+    // override toString method to display task with status
+    @Override
+    public String toString() {
+        return "[" + getStatusIcon() + "] " + description;
+    }
+}
+

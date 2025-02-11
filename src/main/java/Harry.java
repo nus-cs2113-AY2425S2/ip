@@ -1,48 +1,12 @@
 import java.util.Scanner;
 
 public class Harry {
-
-    // constant for maximum number of tasks
+    // Constant max number of tasks
     private static final int MAX_TASKS = 100;
-
-    // task class representing a task with description and done status
-    static class Task {
-        private String description;
-        private boolean isDone;
-
-        // constructor to initialize task with description and default done status
-        public Task(String description) {
-            this.description = description;
-            this.isDone = false;
-        }
-
-        // get status of the task (done or not)
-        public String getStatusIcon() {
-            return (isDone ? "X" : " "); // Return X if done, otherwise return space
-        }
-
-        // mark task as done
-        public void markAsDone() {
-            this.isDone = true;
-        }
-
-        // mark task as not done
-        public void markAsNotDone() {
-            this.isDone = false;
-        }
-
-        // override toString method to display task with status
-        @Override
-        public String toString() {
-            return "[" + getStatusIcon() + "] " + description;
-        }
-    }
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-
-        // task list to store user input
-        Task[] tasks = new Task[MAX_TASKS];
+        Task[] tasks = new Task[MAX_TASKS]; // Task list to store user input
         int taskCount = 0;
 
         System.out.println("____________________________________________________________");
@@ -50,41 +14,78 @@ public class Harry {
         System.out.println(" What can I do for you?");
         System.out.println("____________________________________________________________");
 
-        String input;
         while (true) {
-            input = scanner.nextLine();
+            String input = scanner.nextLine();
+            String[] inputParts = input.split(" ", 2);
+            String command = inputParts[0];
 
-            // exit if user types bye
-            if (input.equals("bye")) {
-                System.out.println("____________________________________________________________");
-                System.out.println(" Bye. Hope to see you again soon!");
-                System.out.println("____________________________________________________________");
-                break;
-            }
+            switch (command) {
+                case "bye":
+                    System.out.println("____________________________________________________________");
+                    System.out.println(" Bye. Hope to see you again soon!");
+                    System.out.println("____________________________________________________________");
+                    scanner.close();
+                    return;
 
-            // display the stored tasks if user types list
-            if (input.equals("list")) {
-                displayTaskList(tasks, taskCount);
-            }
-            // mark a task as done
-            else if (input.startsWith("mark ")) {
-                markTaskAsDone(input, tasks, taskCount);
-            }
-            // unmark a task
-            else if (input.startsWith("unmark ")) {
-                unmarkTask(input, tasks, taskCount);
-            }
-            // add a new task
-            else {
-                addNewTask(input, tasks, taskCount);
-                taskCount++;
+                case "list":
+                    displayTaskList(tasks, taskCount);
+                    break;
+
+                case "mark":
+                    if (inputParts.length > 1) {
+                        markTaskAsDone(inputParts[1], tasks, taskCount);
+                    } else {
+                        System.out.println(" Invalid command. Use 'mark [task number]'.");
+                    }
+                    break;
+
+                case "unmark":
+                    if (inputParts.length > 1) {
+                        unmarkTask(inputParts[1], tasks, taskCount);
+                    } else {
+                        System.out.println(" Invalid command. Use 'unmark [task number]'.");
+                    }
+                    break;
+
+                case "todo":
+                    if (inputParts.length > 1) {
+                        tasks[taskCount] = new Todo(inputParts[1]);
+                        taskCount++;
+                        printAddedTask(tasks[taskCount - 1], taskCount);
+                    } else {
+                        System.out.println(" Invalid command. Use 'todo [task description]'.");
+                    }
+                    break;
+
+                case "deadline":
+                    if (inputParts.length > 1 && inputParts[1].contains(" /by ")) {
+                        String[] deadlineParts = inputParts[1].split(" /by ", 2);
+                        tasks[taskCount] = new Deadline(deadlineParts[0], deadlineParts[1]);
+                        taskCount++;
+                        printAddedTask(tasks[taskCount - 1], taskCount);
+                    } else {
+                        System.out.println(" Invalid command. Use 'deadline [task] /by [time]'.");
+                    }
+                    break;
+
+                case "event":
+                    if (inputParts.length > 1 && inputParts[1].contains(" /from ") && inputParts[1].contains(" /to ")) {
+                        String[] eventParts = inputParts[1].split(" /from | /to ");
+                        tasks[taskCount] = new Event(eventParts[0], eventParts[1], eventParts[2]);
+                        taskCount++;
+                        printAddedTask(tasks[taskCount - 1], taskCount);
+                    } else {
+                        System.out.println(" Invalid command. Use 'event [task] /from [start] /to [end]'.");
+                    }
+                    break;
+
+                default:
+                    System.out.println(" Unknown command. Please try again.");
+                    break;
             }
         }
-
-        scanner.close();
     }
 
-    // display the list of tasks
     private static void displayTaskList(Task[] tasks, int taskCount) {
         System.out.println("____________________________________________________________");
         System.out.println(" Here are the tasks in your list:");
@@ -98,10 +99,9 @@ public class Harry {
         System.out.println("____________________________________________________________");
     }
 
-    // mark task as done
-    private static void markTaskAsDone(String input, Task[] tasks, int taskCount) {
+    private static void markTaskAsDone(String taskIndexStr, Task[] tasks, int taskCount) {
         try {
-            int taskIndex = Integer.parseInt(input.substring(5)) - 1;
+            int taskIndex = Integer.parseInt(taskIndexStr) - 1;
             if (taskIndex >= 0 && taskIndex < taskCount) {
                 tasks[taskIndex].markAsDone();
                 System.out.println("____________________________________________________________");
@@ -111,15 +111,21 @@ public class Harry {
             } else {
                 System.out.println(" Invalid task number.");
             }
-        } catch (NumberFormatException | StringIndexOutOfBoundsException e) {
+        } catch (NumberFormatException e) {
             System.out.println(" Invalid command. Use 'mark [task number]'.");
         }
     }
 
-    // unmark task as done
-    private static void unmarkTask(String input, Task[] tasks, int taskCount) {
+    /**
+     * Unmarks a task as not done.
+     *
+     * @param taskIndexStr The index of the task to be unmarked.
+     * @param tasks The list of tasks.
+     * @param taskCount The number of tasks in the list.
+     */
+    private static void unmarkTask(String taskIndexStr, Task[] tasks, int taskCount) {
         try {
-            int taskIndex = Integer.parseInt(input.substring(7)) - 1;
+            int taskIndex = Integer.parseInt(taskIndexStr) - 1;
             if (taskIndex >= 0 && taskIndex < taskCount) {
                 tasks[taskIndex].markAsNotDone();
                 System.out.println("____________________________________________________________");
@@ -129,16 +135,20 @@ public class Harry {
             } else {
                 System.out.println(" Invalid task number.");
             }
-        } catch (NumberFormatException | StringIndexOutOfBoundsException e) {
+        } catch (NumberFormatException e) {
             System.out.println(" Invalid command. Use 'unmark [task number]'.");
         }
     }
 
-    // add a new task to the list
-    private static void addNewTask(String input, Task[] tasks, int taskCount) {
-        tasks[taskCount] = new Task(input);
+    private static void printAddedTask(Task task, int taskCount) {
         System.out.println("____________________________________________________________");
-        System.out.println(" added: " + input);
+        System.out.println(" Got it. I've added this task:");
+        System.out.println("   " + task);
+        System.out.println(" Now you have " + taskCount + " tasks in the list.");
         System.out.println("____________________________________________________________");
     }
 }
+
+
+
+
