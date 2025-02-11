@@ -116,13 +116,7 @@ public class Harry {
         }
     }
 
-    /**
-     * Unmarks a task as not done.
-     *
-     * @param taskIndexStr The index of the task to be unmarked.
-     * @param tasks The list of tasks.
-     * @param taskCount The number of tasks in the list.
-     */
+
     private static void unmarkTask(String taskIndexStr, Task[] tasks, int taskCount) {
         try {
             int taskIndex = Integer.parseInt(taskIndexStr) - 1;
