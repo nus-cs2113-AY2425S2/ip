@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Ash {
@@ -36,21 +37,51 @@ public class Ash {
                     break;
                 default:
                     if (input.startsWith("mark")) {
-                        handleMark(input);
+                        try {
+                            handleMark(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error handling mark. Please format your input as such: mark <task index>.\n" );
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("unmark")) {
-                        handleUnmark(input);
+                        try {
+                            handleUnmark(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error handling unmark. Please format your input as such: unmark <task index>.\n");
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("todo")) {
-                        createToDo(input);
-                    } else if(input.startsWith("deadline")) {
-                        createDeadline(input);
+                        try {
+                            createToDo(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating ToDo. Please format you input as such: todo <ToDo title>.\n");
+                            System.out.println(border);
+                        }
+                    } else if (input.startsWith("deadline")) {
+                        try {
+                            createDeadline(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating Deadline. Please format you input as such: deadline <Deadline title> / <Due date/time>.\n");
+                            System.out.println(border);
+                        }
                     } else if (input.startsWith("event")) {
-                        createEvent(input);
+                        try {
+                            createEvent(input);
+                        } catch (Exception e) {
+                            System.out.print(border + indent);
+                            System.out.println("Error creating Event. Please format you input as such: event <Event title> / <Start date/time> / <End date/time>.\n");
+                            System.out.println(border);
+                        }
+                    } else {
+                        System.out.print(border + indent);
+                        System.out.println("Invalid command. Please input a valid command such as todo, deadline or event.");
+                        System.out.println(border);
                     }
-                    else {
-                        System.out.println(border + indent + "added: " + input + "\n" + border);
-                        taskList[taskCount] = new Task(input);
-                        taskCount++;
-                    }
+
                     input = sc.nextLine();
             }
         }
