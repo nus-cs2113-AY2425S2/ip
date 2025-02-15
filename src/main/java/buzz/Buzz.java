@@ -6,6 +6,7 @@ import buzz.features.Task;
 import buzz.features.Todo;
 
 import java.util.Scanner;
+import java.util.ArrayList;
 
 public class Buzz {
     //Declare Scanner as a class-level variable
@@ -16,8 +17,7 @@ public class Buzz {
 
 
     //Class-level variables
-    private static final Task[] tasks = new Task[100];
-    private static int taskCount = 0;
+    private static final ArrayList<Task> tasks = new ArrayList<>();
 
     public static void main(String[] args) {
         greet();
@@ -93,8 +93,13 @@ public class Buzz {
             bye();
             printLine();
             return;  // Exit the method (and program)
+        case "delete":
+            printLine();
+            deleteTask(argument);
+            printLine();
+            break;
         default:
-            throw new BuzzException("I don't recognize that command! Try 'list', 'todo [task]', 'event [task] from [start] to [end]', or 'deadline [task] by [date]'.");
+            throw new BuzzException("I don't recognize that command! Try 'list', 'todo [task]', 'event [task] from [start] to [end]', 'deadline [task] by [date]', or 'delete [task number]'.");
         }
     }
 
@@ -122,28 +127,21 @@ public class Buzz {
             throw new BuzzException("Invalid task! Something went wrong while adding it.");
         }
 
-        if (taskCount >= 100) {
-            throw new BuzzException("Sorry, I can't add more tasks. My task list is full! Go play Brawl Stars or something.");
-        }
-
-        tasks[taskCount] = task;
-        taskCount++;
-
-        System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + taskCount + " tasks in the list.");
+        tasks.add(task);
+        System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + tasks.size() + " tasks in the list.");
     }
-
 
     /*Reworked listTasks method to use the toString method in the Task class
     Just call tasks[i-1] instead of tasks[i-1].getDescription()
     System.out.println() will implicitly invoke the toString method
     If task and its subclasses have a toString method, it will be called, and the correctly formatted output will be printed*/
     public static void listTasks() {
-        if (taskCount == 0) {
+        if (tasks.isEmpty()) {
             System.out.println("Buzz: You have no tasks in your list.");
         } else {
             System.out.println("Buzz: Here are the tasks in your list:");
-            for (int i = 1; i <= taskCount; i += 1) {
-                System.out.println((i) + ". " + tasks[i - INDEX_OFFSET]);
+            for (int i = 1; i <= tasks.size(); i += 1) {
+                System.out.println((i) + ". " + tasks.get(i - INDEX_OFFSET));
             }
         }
     }
@@ -152,12 +150,12 @@ public class Buzz {
     public static void markTaskAsDone(String taskNumberStr) throws BuzzException {
         try {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
-            if (taskNumber >= 0 && taskNumber < taskCount) {
-                tasks[taskNumber].markAsDone();
+            if (taskNumber >= 0 && taskNumber < tasks.size()) {
+                tasks.get(taskNumber).markAsDone();
                 System.out.println("Buzz: I've marked this task as done, 1 less task to playing Brawl Stars!");
-                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
+                System.out.println(tasks.get(taskNumber)); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
-                throw new BuzzException("Invalid task number! Enter a number between 1 and " + taskCount);
+                throw new BuzzException("Invalid task number! Enter a number between 1 and " + tasks.size());
 
             }
         } catch (NumberFormatException e) {
@@ -169,12 +167,12 @@ public class Buzz {
     public static void markTaskAsNotDone(String taskNumberStr) throws BuzzException {
         try {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
-            if (taskNumber >= 0 && taskNumber < taskCount) {
-                tasks[taskNumber].markAsUndone();
+            if (taskNumber >= 0 && taskNumber < tasks.size()) {
+                tasks.get(taskNumber).markAsUndone();
                 System.out.println("Buzz: OK, I've unmarked this task, ugh I guess u better do it now.");
-                System.out.println(tasks[taskNumber]); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
+                System.out.println(tasks.get(taskNumber)); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
-                throw new BuzzException("Invalid task number! Enter a number between 1 and " + taskCount);
+                throw new BuzzException("Invalid task number! Enter a number between 1 and " + tasks.size());
             }
         } catch (NumberFormatException e) {
             //Catch block to handle NumberFormatException
@@ -212,6 +210,22 @@ public class Buzz {
 
         addTask(new Deadline(taskDescription, dueDate));
     }
+    public static void deleteTask(String taskNumberStr) throws BuzzException {
+        try {
+            int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
+            if (taskNumber >= 0 && taskNumber < tasks.size()) {
+                Task removedTask = tasks.remove(taskNumber);
+                System.out.println("Buzz: Noted. I've removed this task:");
+                System.out.println("      " + removedTask);
+                System.out.println("      Now you have " + tasks.size() + " tasks in the list.");
+            } else {
+                throw new BuzzException("Invalid task number! Enter a number between 1 and " + tasks.size());
+            }
+        } catch (NumberFormatException e) {
+            throw new BuzzException("Please provide a valid task number.");
+        }
+    }
+
 }
 
 
