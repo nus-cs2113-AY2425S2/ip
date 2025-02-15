@@ -8,6 +8,9 @@ import buzz.features.Todo;
 import java.util.Scanner;
 import java.util.ArrayList;
 
+import java.io.IOException;
+
+
 public class Buzz {
     //Declare Scanner as a class-level variable
     private static final Scanner scanner = new Scanner(System.in);
@@ -18,9 +21,11 @@ public class Buzz {
 
     //Class-level variables
     private static final ArrayList<Task> tasks = new ArrayList<>();
+    private static Task lastDeletedTask = null;
 
     public static void main(String[] args) {
         greet();
+        loadTasksFromStorage(); //  Load tasks from file at start
 
         while (true) {
             System.out.print("You: ");
@@ -38,6 +43,19 @@ public class Buzz {
 
 
     // Helper Methods
+    public static void loadTasksFromStorage() {
+        try {
+            Storage.createStorage(); //  Ensure the file exists first
+            tasks.addAll(Storage.loadTasks()); //  Now load tasks safely
+            System.out.println("Buzz: Loaded " + tasks.size() + " tasks from storage.");
+        } catch (IOException e) {
+            System.out.println("Buzz: Could not load tasks: " + e.getMessage());
+        }
+    }
+
+
+
+
     public static void ProcessInput(String input) throws BuzzException {
         // Split the input into command and argument
         String[] parts = input.split(" ", 2);  // Split into 2 parts: command and the rest
@@ -60,19 +78,16 @@ public class Buzz {
             addTask(new Todo(argument));
             printLine();
             break;
-
         case "event":
             printLine(); // Prints a separator line
             handleEvent(argument);
             printLine();
             break;
-
         case "deadline":
             printLine();
             handleDeadline(argument);
             printLine();
             break;
-
         case "list":
             printLine();
             listTasks();
@@ -92,10 +107,15 @@ public class Buzz {
             printLine();
             bye();
             printLine();
-            return;  // Exit the method (and program)
+            System.exit(0);  // Exit the method (and program)
         case "delete":
             printLine();
             deleteTask(argument);
+            printLine();
+            break;
+        case "reset":
+            printLine();
+            resetTasks();
             printLine();
             break;
         default:
@@ -127,8 +147,15 @@ public class Buzz {
             throw new BuzzException("Invalid task! Something went wrong while adding it.");
         }
 
-        tasks.add(task);
-        System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + tasks.size() + " tasks in the list.");
+        tasks.add(task); //  Add to in-memory list
+
+        try {
+            Storage.appendTaskToStorage(task); //  Save to file
+            System.out.println("Buzz: Added: " + task + NEW_LINE + SPACE + "Now you have " + tasks.size() + " tasks in the list.");
+            System.out.println(SPACE + "✅ Task saved successfully to storage!");
+        } catch (IOException e) {
+            System.out.println("Buzz: Couldn't save task! " + e.getMessage());
+        }
     }
 
     /*Reworked listTasks method to use the toString method in the Task class
@@ -152,6 +179,9 @@ public class Buzz {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
             if (taskNumber >= 0 && taskNumber < tasks.size()) {
                 tasks.get(taskNumber).markAsDone();
+
+                Storage.saveTasks(tasks); //  Directly call Storage to save all tasks
+
                 System.out.println("Buzz: I've marked this task as done, 1 less task to playing Brawl Stars!");
                 System.out.println(tasks.get(taskNumber)); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
@@ -161,6 +191,8 @@ public class Buzz {
         } catch (NumberFormatException e) {
             throw new BuzzException("Please provide a valid task number.");
 
+        } catch (IOException e) {
+            System.out.println("Buzz: Couldn't save changes! " + e.getMessage());
         }
     }
 
@@ -169,6 +201,9 @@ public class Buzz {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
             if (taskNumber >= 0 && taskNumber < tasks.size()) {
                 tasks.get(taskNumber).markAsUndone();
+
+                Storage.saveTasks(tasks); //  Directly call Storage to save all tasks
+
                 System.out.println("Buzz: OK, I've unmarked this task, ugh I guess u better do it now.");
                 System.out.println(tasks.get(taskNumber)); //Reworked to use the toString method in the Task class, as well as overriding "toString()" of subclasses
             } else {
@@ -177,6 +212,8 @@ public class Buzz {
         } catch (NumberFormatException e) {
             //Catch block to handle NumberFormatException
             throw new BuzzException("Please provide a valid task number.");
+        } catch (IOException e) {
+            System.out.println("Buzz: Couldn't save changes! " + e.getMessage());
         }
     }
 
@@ -215,6 +252,9 @@ public class Buzz {
             int taskNumber = Integer.parseInt(taskNumberStr) - 1; // Convert to 0-based index
             if (taskNumber >= 0 && taskNumber < tasks.size()) {
                 Task removedTask = tasks.remove(taskNumber);
+
+                Storage.saveTasks(tasks); //  Directly call Storage to save all tasks
+
                 System.out.println("Buzz: Noted. I've removed this task:");
                 System.out.println("      " + removedTask);
                 System.out.println("      Now you have " + tasks.size() + " tasks in the list.");
@@ -223,9 +263,32 @@ public class Buzz {
             }
         } catch (NumberFormatException e) {
             throw new BuzzException("Please provide a valid task number.");
+
+        } catch (IOException e) {
+            System.out.println("Buzz: Couldn't save changes! " + e.getMessage());
         }
     }
 
+    public static void resetTasks() {
+        System.out.println("⚠️ WARNING: This will delete ALL your tasks permanently!");
+        System.out.print("Type 'BUZZ' to proceed, or anything else to cancel: ");
+
+        String confirmation = scanner.nextLine().trim(); // Read user input
+
+        if (!confirmation.equalsIgnoreCase("BUZZ")) {
+            System.out.println("Buzz: Reset cancelled. Your tasks are safe. ✅");
+            return; // Exit method without resetting
+        }
+
+        try {
+            tasks.clear(); //  Clear in-memory list
+            Storage.clearStorage(); //  Directly call Storage to clear the file
+            System.out.println("Buzz: All tasks have been reset. 🚀");
+        } catch (IOException e) {
+            System.out.println("Buzz: Couldn't reset tasks! " + e.getMessage());
+
+        }
+    }
 }
 
 
