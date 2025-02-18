@@ -1,3 +1,5 @@
+package harry.task;
+
 public class Deadline extends Task {
     private final String by;
     public Deadline(String description, String by) {
