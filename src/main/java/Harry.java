@@ -24,52 +24,39 @@ public class Harry {
             String[] inputParts = input.split(" ", 2);
             String command = inputParts[0];
 
-            switch (command) {
-                case "bye":
-                    printExitMessage();
-                    return;
-                case "list":
-                    displayTaskList();
-                    break;
-                case "mark":
-                    if (inputParts.length > 1) {
+            try {
+                switch (command) {
+                    case "bye":
+                        printExitMessage();
+                        return;
+                    case "list":
+                        displayTaskList();
+                        break;
+                    case "mark":
+                        validateCommandArgs(inputParts, "mark [task number]");
                         markTaskAsDone(inputParts[1]);
-                    } else {
-                        printInvalidCommand("mark [task number]");
-                    }
-                    break;
-                case "unmark":
-                    if (inputParts.length > 1) {
+                        break;
+                    case "unmark":
+                        validateCommandArgs(inputParts, "unmark [task number]");
                         unmarkTask(inputParts[1]);
-                    } else {
-                        printInvalidCommand("unmark [task number]");
-                    }
-                    break;
-                case "todo":
-                    if (inputParts.length > 1) {
+                        break;
+                    case "todo":
+                        validateCommandArgs(inputParts, "todo [description]");
                         addTask(new Todo(inputParts[1]));
-                    } else {
-                        printInvalidCommand("todo [description]");
-                    }
-                    break;
-                case "deadline":
-                    if (inputParts.length > 1 && inputParts[1].contains("/by ")) {
-                        String[] details = inputParts[1].split(" /by ", 2);
-                        addTask(new Deadline(details[0], details[1]));
-                    } else {
-                        printInvalidCommand("deadline [description] /by [time]");
-                    }
-                    break;
-                case "event":
-                    if (inputParts.length > 1 && inputParts[1].contains("/from ") && inputParts[1].contains("/to ")) {
-                        String[] details = inputParts[1].split(" /from | /to ");
-                        addTask(new Event(details[0], details[1], details[2]));
-                    } else {
-                        printInvalidCommand("event [description] /from [start time] /to [end time]");
-                    }
-                    break;
-                default:
-                    System.out.println("Unknown command. Please try again.");
+                        break;
+                    case "deadline":
+                        validateCommandArgs(inputParts, "deadline [description] /by [time]");
+                        addDeadline(inputParts[1]);
+                        break;
+                    case "event":
+                        validateCommandArgs(inputParts, "event [description] /from [start time] /to [end time]");
+                        addEvent(inputParts[1]);
+                        break;
+                    default:
+                        throw new HarryException("Unknown command. Please try again.");
+                }
+            } catch (HarryException e) {
+                printErrorMessage(e.getMessage());
             }
         }
     }
@@ -93,42 +80,22 @@ public class Harry {
         System.out.println(LINE_SEPARATOR);
     }
 
-    private static void markTaskAsDone(String taskIndexStr) {
-        try {
-            int taskIndex = Integer.parseInt(taskIndexStr) - 1;
-            if (isValidTaskIndex(taskIndex)) {
-                tasks.get(taskIndex).markAsDone();
-                System.out.println(LINE_SEPARATOR);
-                System.out.println(" Nice! I've marked this task as done:");
-                System.out.println(" " + tasks.get(taskIndex));
-                System.out.println(LINE_SEPARATOR);
-            } else {
-                System.out.println(" Invalid task number.");
-            }
-        } catch (NumberFormatException e) {
-            printInvalidCommand("mark [task number]");
-        }
+    private static void markTaskAsDone(String taskIndexStr) throws HarryException {
+        int taskIndex = parseTaskIndex(taskIndexStr);
+        tasks.get(taskIndex).markAsDone();
+        System.out.println(LINE_SEPARATOR);
+        System.out.println(" Nice! I've marked this task as done:");
+        System.out.println(" " + tasks.get(taskIndex));
+        System.out.println(LINE_SEPARATOR);
     }
 
-    private static void unmarkTask(String taskIndexStr) {
-        try {
-            int taskIndex = Integer.parseInt(taskIndexStr) - 1;
-            if (isValidTaskIndex(taskIndex)) {
-                tasks.get(taskIndex).markAsNotDone();
-                System.out.println(LINE_SEPARATOR);
-                System.out.println(" OK, I've marked this task as not done yet:");
-                System.out.println(" " + tasks.get(taskIndex));
-                System.out.println(LINE_SEPARATOR);
-            } else {
-                System.out.println(" Invalid task number.");
-            }
-        } catch (NumberFormatException e) {
-            printInvalidCommand("unmark [task number]");
-        }
-    }
-
-    private static boolean isValidTaskIndex(int index) {
-        return index >= 0 && index < tasks.size();
+    private static void unmarkTask(String taskIndexStr) throws HarryException {
+        int taskIndex = parseTaskIndex(taskIndexStr);
+        tasks.get(taskIndex).markAsNotDone();
+        System.out.println(LINE_SEPARATOR);
+        System.out.println(" OK, I've marked this task as not done yet:");
+        System.out.println(" " + tasks.get(taskIndex));
+        System.out.println(LINE_SEPARATOR);
     }
 
     private static void addTask(Task task) {
@@ -140,10 +107,54 @@ public class Harry {
         System.out.println(LINE_SEPARATOR);
     }
 
-    private static void printInvalidCommand(String correctFormat) {
-        System.out.println(" Invalid command. Use: " + correctFormat);
+    private static void addDeadline(String input) throws HarryException {
+        if (!input.contains(" /by ")) {
+            throw new HarryException("Invalid Deadline format. Use: deadline [description] /by [time]");
+        }
+        String[] details = input.split(" /by ", 2);
+        addTask(new Deadline(details[0], details[1]));
+    }
+
+    private static void addEvent(String input) throws HarryException {
+        if (!input.contains(" /from ") || !input.contains(" /to ")) {
+            throw new HarryException("Invalid Event format. Use: event [description] /from [start time] /to [end time]");
+        }
+        String[] details = input.split(" /from | /to ");
+        if (details.length < 3) {
+            throw new HarryException("Invalid Event format. Use: event [description] /from [start time] /to [end time]");
+        }
+        addTask(new Event(details[0], details[1], details[2]));
+    }
+
+    private static int parseTaskIndex(String taskIndexStr) throws HarryException {
+        try {
+            int taskIndex = Integer.parseInt(taskIndexStr) - 1;
+            if (!isValidTaskIndex(taskIndex)) {
+                throw new HarryException("Invalid task number. Please enter a valid task number.");
+            }
+            return taskIndex;
+        } catch (NumberFormatException e) {
+            throw new HarryException("Invalid task number. Please enter a number.");
+        }
+    }
+
+    private static boolean isValidTaskIndex(int index) {
+        return index >= 0 && index < tasks.size();
+    }
+
+    private static void validateCommandArgs(String[] inputParts, String correctFormat) throws HarryException {
+        if (inputParts.length < 2 || inputParts[1].trim().isEmpty()) {
+            throw new HarryException("Invalid command. Use: " + correctFormat);
+        }
+    }
+
+    private static void printErrorMessage(String message) {
+        System.out.println(LINE_SEPARATOR);
+        System.out.println(" OOPS!!! " + message);
+        System.out.println(LINE_SEPARATOR);
     }
 }
+
 
 
 
