@@ -1,3 +1,10 @@
+package harry;
+
+import harry.task.Task;
+import harry.task.Todo;
+import harry.task.Deadline;
+import harry.task.Event;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -109,7 +116,7 @@ public class Harry {
 
     private static void addDeadline(String input) throws HarryException {
         if (!input.contains(" /by ")) {
-            throw new HarryException("Invalid Deadline format. Use: deadline [description] /by [time]");
+            throw new HarryException("Invalid harry.task.Deadline format. Use: deadline [description] /by [time]");
         }
         String[] details = input.split(" /by ", 2);
         addTask(new Deadline(details[0], details[1]));
@@ -117,11 +124,11 @@ public class Harry {
 
     private static void addEvent(String input) throws HarryException {
         if (!input.contains(" /from ") || !input.contains(" /to ")) {
-            throw new HarryException("Invalid Event format. Use: event [description] /from [start time] /to [end time]");
+            throw new HarryException("Invalid harry.task.Event format. Use: event [description] /from [start time] /to [end time]");
         }
         String[] details = input.split(" /from | /to ");
         if (details.length < 3) {
-            throw new HarryException("Invalid Event format. Use: event [description] /from [start time] /to [end time]");
+            throw new HarryException("Invalid harry.task.Event format. Use: event [description] /from [start time] /to [end time]");
         }
         addTask(new Event(details[0], details[1], details[2]));
     }

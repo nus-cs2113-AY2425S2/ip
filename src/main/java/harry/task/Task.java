@@ -1,3 +1,5 @@
+package harry.task;
+
 // task class representing a task with description and done status
 public class Task {
     protected String description;
