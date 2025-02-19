@@ -59,6 +59,10 @@ public class Harry {
                         validateCommandArgs(inputParts, "event [description] /from [start time] /to [end time]");
                         addEvent(inputParts[1]);
                         break;
+                    case "delete":
+                        validateCommandArgs(inputParts, "delete [task number]");
+                        deleteTask(inputParts[1]);
+                        break;
                     default:
                         throw new HarryException("Unknown command. Please try again.");
                 }
@@ -116,7 +120,7 @@ public class Harry {
 
     private static void addDeadline(String input) throws HarryException {
         if (!input.contains(" /by ")) {
-            throw new HarryException("Invalid harry.task.Deadline format. Use: deadline [description] /by [time]");
+            throw new HarryException("Invalid deadline format. Use: deadline [description] /by [time]");
         }
         String[] details = input.split(" /by ", 2);
         addTask(new Deadline(details[0], details[1]));
@@ -124,13 +128,23 @@ public class Harry {
 
     private static void addEvent(String input) throws HarryException {
         if (!input.contains(" /from ") || !input.contains(" /to ")) {
-            throw new HarryException("Invalid harry.task.Event format. Use: event [description] /from [start time] /to [end time]");
+            throw new HarryException("Invalid event format. Use: event [description] /from [start time] /to [end time]");
         }
         String[] details = input.split(" /from | /to ");
         if (details.length < 3) {
-            throw new HarryException("Invalid harry.task.Event format. Use: event [description] /from [start time] /to [end time]");
+            throw new HarryException("Invalid event format. Use: event [description] /from [start time] /to [end time]");
         }
         addTask(new Event(details[0], details[1], details[2]));
+    }
+
+    private static void deleteTask(String taskIndexStr) throws HarryException {
+        int taskIndex = parseTaskIndex(taskIndexStr);
+        Task removedTask = tasks.remove(taskIndex);
+        System.out.println(LINE_SEPARATOR);
+        System.out.println(" Noted. I've removed this task:");
+        System.out.println("   " + removedTask);
+        System.out.println(" Now you have " + tasks.size() + " tasks in the list.");
+        System.out.println(LINE_SEPARATOR);
     }
 
     private static int parseTaskIndex(String taskIndexStr) throws HarryException {
@@ -161,6 +175,7 @@ public class Harry {
         System.out.println(LINE_SEPARATOR);
     }
 }
+
 
 
 
