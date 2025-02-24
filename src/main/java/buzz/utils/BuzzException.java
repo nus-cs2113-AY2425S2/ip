@@ -1,4 +1,5 @@
-package buzz;
+
+package buzz.utils;
 
 public class BuzzException extends Exception {
     public BuzzException(String message) {
