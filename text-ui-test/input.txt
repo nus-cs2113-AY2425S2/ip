@@ -1,0 +1,25 @@
+list
+todo
+todo go for training
+deadline
+deadline dead1 /by now
+deadline score a hat trick /by 2025-05-25 1700
+event
+event even1 /from then /to now
+event manchester derby /from 2025-04-05 1400 /to 2025-04-05 1600
+mark a
+mark 4
+mark 3
+mark 1
+unmark a
+unmark 4
+unmark 1
+list
+find
+find no
+find hat trick
+delete
+delete 4
+delete 2
+list
+bye

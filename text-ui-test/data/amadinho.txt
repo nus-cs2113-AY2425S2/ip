@@ -1,0 +1,2 @@
+T | _ | go for training
+E | X | manchester derby | 05 Apr 2025 1400 | 05 Apr 2025 1600
