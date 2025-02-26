@@ -1,12 +1,28 @@
 package buzz.utils;
 
-import buzz.features.*;
+import buzz.features.Deadline;
+import buzz.features.Event;
+import buzz.features.Task;
+import buzz.features.TaskList;
+import buzz.features.Todo;
 
 import java.io.IOException;
 import java.util.Scanner;
 
-public class Parser {
+/**
+ * The Parser class is responsible for processing user input and delegating
+ * commands to the appropriate methods to manage tasks.
+ */
 
+public class Parser {
+    /**
+     * Processes the user input command and executes the corresponding task operation.
+     *
+     * @param input the raw input string entered by the user
+     * @param tasks the current TaskList containing all tasks
+     * @param ui    the user interface object for interacting with the user
+     * @throws BuzzException if the input command is invalid or task processing fails
+     */
     public void processInput(String input, TaskList tasks, Ui ui) throws BuzzException {
         String[] parts = input.split(" ", 2);
         String command = parts[0].toLowerCase();
@@ -52,6 +68,14 @@ public class Parser {
         }
     }
 
+    /**
+     * Adds a new task to the task list, saves it to storage, and updates the UI.
+     *
+     * @param task  the task to be added
+     * @param tasks the current TaskList
+     * @param ui    the user interface for feedback
+     * @throws BuzzException if adding the task fails
+     */
     private void addTask(Task task, TaskList tasks, Ui ui) throws BuzzException {
         tasks.add(task);
         try {
@@ -77,6 +101,15 @@ public class Parser {
         tasks.deleteTask(taskNumber, ui);
     }
 
+    /**
+     * Resets the current task list after confirming the reset action with the user.
+     *
+     * <p>The user is prompted for confirmation. The reset is only executed if the user inputs "BUZZ".
+     * Otherwise, the reset is cancelled.</p>
+     *
+     * @param tasks the current TaskList to be reset
+     * @param ui    the user interface for interaction and feedback
+     */
     private void resetTasks(TaskList tasks, Ui ui) {
         ui.confirmReset();
         Scanner scanner = new Scanner(System.in);
@@ -90,6 +123,16 @@ public class Parser {
         tasks.resetTasks(ui);
     }
 
+    /**
+     * Processes the input for an event command, validates its format, and adds the event task.
+     *
+     * <p>The expected format is: event [description] from [start] to [end].</p>
+     *
+     * @param argument the argument string containing event details
+     * @param tasks    the current TaskList
+     * @param ui       the user interface for feedback
+     * @throws BuzzException if the event command format is invalid
+     */
     private void handleEvent(String argument, TaskList tasks, Ui ui) throws BuzzException {
         String[] details = argument.split(" from ", 2);
         if (details.length < 2) {
@@ -102,6 +145,16 @@ public class Parser {
         addTask(new Event(details[0], times[0], times[1]), tasks, ui);
     }
 
+    /**
+     * Processes the input for a deadline command, validates its format, and adds the deadline task.
+     *
+     * <p>The expected format is: deadline [description] by [due date].</p>
+     *
+     * @param argument the argument string containing deadline details
+     * @param tasks    the current TaskList
+     * @param ui       the user interface for feedback
+     * @throws BuzzException if the deadline command format is invalid
+     */
     private void handleDeadline(String argument, TaskList tasks, Ui ui) throws BuzzException {
         String[] details = argument.split(" by ", 2);
         if (details.length < 2) {
@@ -109,12 +162,21 @@ public class Parser {
         }
         addTask(new Deadline(details[0], details[1]), tasks, ui);
     }
+
+
+    /**
+     * Finds and displays tasks that contain the given keyword in their description.
+     *
+     * @param keyword the search term to filter tasks
+     * @param tasks   the current TaskList
+     * @param ui      the user interface for displaying search results
+     * @throws BuzzException if the keyword is empty
+     */
     private void findTasks(String keyword, TaskList tasks, Ui ui) throws BuzzException {
         if (keyword.isEmpty()) {
             throw new BuzzException("Please provide a keyword to search for. Usage: find [keyword]");
         }
 
-//        ui.printLine();
         boolean found = false;
         int matchNumber = 1;
 
