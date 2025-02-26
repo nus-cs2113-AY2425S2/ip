@@ -6,10 +6,22 @@ import buzz.utils.Ui;
 
 import java.io.IOException;
 
+
+/**
+ * Represents a list of tasks and provides methods to manipulate the tasks,
+ * such as adding, removing, updating, and persisting them.
+ */
 public class TaskList {
     protected Task[] tasks = new Task[100];
     private int taskCount = 0;
 
+    /**
+     * Loads tasks from the provided array into the task list.
+     * Only tasks up to the capacity of the internal array are loaded.
+     *
+     * @param loadedTasks an array of tasks loaded from storage
+     * @param count       the number of tasks to load
+     */
     public void loadTasks(Task[] loadedTasks, int count) {
         for (int i = 0; i < count && i < tasks.length; i++) {
             tasks[i] = loadedTasks[i];
@@ -17,6 +29,12 @@ public class TaskList {
         taskCount = Math.min(count, tasks.length);
     }
 
+    /**
+     * Returns the number of tasks currently stored.
+     * This method counts only non-null tasks.
+     *
+     * @return the number of tasks in the list
+     */
     public int getSize() {
         int count = 0;
         for (Task task : tasks) {
@@ -31,32 +49,18 @@ public class TaskList {
         return taskCount == 0;
     }
 
+    /**
+     * Retrieves the task at the specified index.
+     *
+     * @param index the index of the task to retrieve
+     * @return the task at the specified index
+     * @throws BuzzException if the index is invalid
+     */
     public Task get(int index) throws BuzzException {
         if (index < 0 || index >= taskCount) {
             throw new BuzzException("Buzz: Invalid task index! 🚨");
         }
         return tasks[index];
-    }
-
-    public void add(Task task) throws BuzzException {
-        if (taskCount >= tasks.length) {
-            throw new BuzzException("Buzz: Task list is full! ❌");
-        }
-        tasks[taskCount++] = task;
-
-    }
-
-    public Task remove(int index) throws BuzzException {
-        if (index < 0 || index >= taskCount) {
-            throw new BuzzException("Buzz: Invalid task index! ❌");
-        }
-        Task removedTask = tasks[index];
-        for (int i = index; i < taskCount - 1; i++) {
-            tasks[i] = tasks[i + 1];
-        }
-        tasks[--taskCount] = null;
-
-        return removedTask;
     }
 
     public void clear() {
@@ -66,6 +70,13 @@ public class TaskList {
         taskCount = 0;
     }
 
+    public void add(Task task) throws BuzzException {
+        if (taskCount >= tasks.length) {
+            throw new BuzzException("Buzz: Task list is full! ❌");
+        }
+        tasks[taskCount++] = task;
+
+    }
     public void addTask(Task task, Ui ui) throws BuzzException {
         add(task);
         try {
@@ -96,6 +107,19 @@ public class TaskList {
         }
     }
 
+
+    public Task remove(int index) throws BuzzException {
+        if (index < 0 || index >= taskCount) {
+            throw new BuzzException("Buzz: Invalid task index! ❌");
+        }
+        Task removedTask = tasks[index];
+        for (int i = index; i < taskCount - 1; i++) {
+            tasks[i] = tasks[i + 1];
+        }
+        tasks[--taskCount] = null;
+
+        return removedTask;
+    }
     public void deleteTask(int taskNumber, Ui ui) throws BuzzException {
         Task removedTask = remove(taskNumber);
         try {
@@ -106,6 +130,12 @@ public class TaskList {
         }
     }
 
+    /**
+     * Resets the task list by clearing all tasks and the storage file.
+     * Updates the user interface with the reset status.
+     *
+     * @param ui the user interface for feedback
+     */
     public void resetTasks(Ui ui) {
         try {
             clear();
@@ -138,208 +168,3 @@ public class TaskList {
     }
 }
 
-
-//package buzz.utils;
-//
-//import buzz.features.Task;
-//import java.io.IOException;
-//import java.util.ArrayList;
-//import java.util.List;
-//
-//public class TaskList {
-//    private final ArrayList<Task> tasks;
-//
-//    public TaskList() {
-//        this.tasks = new ArrayList<>();
-//    }
-//
-//    public void loadTasks(List<Task> loadedTasks) {
-//        this.tasks.addAll(loadedTasks);
-//    }
-//
-//    public int getSize() {
-//        return tasks.size();
-//    }
-//
-//    public boolean isEmpty() {
-//        return tasks.isEmpty();
-//    }
-//
-//    public int size() {
-//        return tasks.size();
-//    }
-//
-//    public Task get(int index) throws BuzzException {
-//        if (index < 0 || index >= tasks.size()) {
-//            throw new BuzzException("Invalid task index!");
-//        }
-//        return tasks.get(index);
-//    }
-//
-//    public void add(Task task) {
-//        tasks.add(task);
-//    }
-//
-//    public Task remove(int index) throws BuzzException {
-//        if (index < 0 || index >= tasks.size()) {
-//            throw new BuzzException("Invalid task index!");
-//        }
-//        return tasks.remove(index);
-//    }
-//
-//    public void clear() {
-//        tasks.clear();
-//    }
-//
-//    public void addTask(Task task, Ui ui) throws BuzzException {
-//        tasks.add(task);
-//        try {
-//            Storage.appendTaskToStorage(task);
-//            ui.taskAdded(task, tasks.size());
-//        } catch (IOException e) {
-//            ui.showMessage("Buzz: Couldn't save task! " + e.getMessage());
-//        }
-//    }
-//
-//    public void markTaskAsDone(int taskNumber, Ui ui) throws BuzzException {
-//        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-//            throw new BuzzException("Invalid task number!");
-//        }
-//        tasks.get(taskNumber).markAsDone();
-//        try {
-//            Storage.saveTasks(tasks);
-//            ui.taskMarkedDone(tasks.get(taskNumber));
-//        } catch (IOException e) {
-//            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-//        }
-//    }
-//
-//    public void markTaskAsNotDone(int taskNumber, Ui ui) throws BuzzException {
-//        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-//            throw new BuzzException("Invalid task number!");
-//        }
-//        tasks.get(taskNumber).markAsUndone();
-//        try {
-//            Storage.saveTasks(tasks);
-//            ui.taskMarkedUndone(tasks.get(taskNumber));
-//        } catch (IOException e) {
-//            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-//        }
-//    }
-//
-//    public void deleteTask(int taskNumber, Ui ui) throws BuzzException {
-//        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-//            throw new BuzzException("Invalid task number!");
-//        }
-//        Task removedTask = tasks.remove(taskNumber);
-//        try {
-//            Storage.saveTasks(tasks);
-//            ui.taskDeleted(removedTask, tasks.size());
-//        } catch (IOException e) {
-//            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-//        }
-//    }
-//
-//    public void resetTasks(Ui ui) {
-//        try {
-//            tasks.clear();
-//            Storage.clearStorage();
-//            ui.showMessage("Buzz: All tasks have been reset. 🚀");
-//        } catch (IOException e) {
-//            ui.showMessage("Buzz: Couldn't reset tasks! " + e.getMessage());
-//        }
-//    }
-//
-//    public void listTasks(Ui ui) {
-//        ui.listTasks(tasks);
-//    }
-//}
-//
-////package buzz.utils;
-////
-////import buzz.features.Task;
-////import java.io.IOException;
-////import java.util.ArrayList;
-////import java.util.List;
-////
-////public class TaskList {
-////    private final ArrayList<Task> tasks;
-////
-////    public TaskList() {
-////        this.tasks = new ArrayList<>();
-////    }
-////
-////    public void loadTasks(List<Task> loadedTasks) {
-////        this.tasks.addAll(loadedTasks);
-////    }
-////
-////    public int getSize() {
-////        return tasks.size();
-////    }
-////
-////    public void addTask(Task task, Ui ui) throws BuzzException {
-////        tasks.add(task);
-////        try {
-////            Storage.appendTaskToStorage(task);
-////            ui.taskAdded(task, tasks.size());
-////        } catch (IOException e) {
-////            ui.showMessage("Buzz: Couldn't save task! " + e.getMessage());
-////        }
-////    }
-////
-////    public void markTaskAsDone(int taskNumber, Ui ui) throws BuzzException {
-////        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-////            throw new BuzzException("Invalid task number!");
-////        }
-////        tasks.get(taskNumber).markAsDone();
-////        try {
-////            Storage.saveTasks(tasks);
-////            ui.taskMarkedDone(tasks.get(taskNumber));
-////        } catch (IOException e) {
-////            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-////        }
-////    }
-////
-////    public void markTaskAsNotDone(int taskNumber, Ui ui) throws BuzzException {
-////        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-////            throw new BuzzException("Invalid task number!");
-////        }
-////        tasks.get(taskNumber).markAsUndone();
-////        try {
-////            Storage.saveTasks(tasks);
-////            ui.taskMarkedUndone(tasks.get(taskNumber));
-////        } catch (IOException e) {
-////            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-////        }
-////    }
-////
-////    public void deleteTask(int taskNumber, Ui ui) throws BuzzException {
-////        if (taskNumber < 0 || taskNumber >= tasks.size()) {
-////            throw new BuzzException("Invalid task number!");
-////        }
-////        Task removedTask = tasks.remove(taskNumber);
-////        try {
-////            Storage.saveTasks(tasks);
-////            ui.taskDeleted(removedTask, tasks.size());
-////        } catch (IOException e) {
-////            ui.showMessage("Buzz: Couldn't save changes! " + e.getMessage());
-////        }
-////    }
-////
-////    public void resetTasks(Ui ui) {
-////        try {
-////            tasks.clear();
-////            Storage.clearStorage();
-////            ui.showMessage("Buzz: All tasks have been reset. 🚀");
-////        } catch (IOException e) {
-////            ui.showMessage("Buzz: Couldn't reset tasks! " + e.getMessage());
-////        }
-////    }
-////
-////    public void listTasks(Ui ui) {
-////        ui.listTasks(tasks);
-////    }
-////
-////    public Task get(int taskNumber) {
-////    }
-////}

@@ -2,6 +2,10 @@ package buzz.utils;
 
 import buzz.features.Task;
 
+/**
+ * The Ui class manages all user interactions by printing messages,
+ * prompting for input, and displaying task-related information.
+ */
 public class Ui {
 
     public void greet() {
@@ -14,12 +18,22 @@ public class Ui {
         System.out.print("You: ");
     }
 
+    /**
+     * Displays an error message to the user with formatting.
+     *
+     * @param message the error message to display
+     */
     public void showError(String message) {
         printLine();
         System.out.println("Buzz: " + message);
         printLine();
     }
 
+    /**
+     * Displays a message to the user with consistent formatting.
+     *
+     * @param message the message to display
+     */
     public void showMessage(String message) {
         System.out.println("Buzz: " + message);
         printLine();
@@ -68,6 +82,10 @@ public class Ui {
         printLine();
     }
 
+    /**
+     * Prompts the user for confirmation before resetting all tasks.
+     * The user must type 'BUZZ' to proceed with deletion.
+     */
     public void confirmReset() {
         printLine();
         System.out.println("⚠️ WARNING: This will delete ALL your tasks permanently!");
