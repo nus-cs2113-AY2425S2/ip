@@ -3,31 +3,37 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Ash {
-    public static TaskList taskList = new TaskList();
-    public static String border = "     ____________________________________________________________\n";
-    public static String indent = "     ";
+    private static TaskList taskList;
+    private static Ui ui;
+    private static Storage storage;
+    private static Parser parser;
     public static final String FILE_PATH = "tasks.txt";
 
     public static void main(String[] args) {
-        loadTasksFromFile();
+        taskList = new TaskList();
+        ui = new Ui();
+        storage = new Storage(FILE_PATH);
+        storage.loadTasksFromFile(taskList);
+        parser = new Parser();
+        storage.loadTasksFromFile(taskList);
         Scanner sc = new Scanner(System.in);
 
-        String greeting = indent + "Hello! I'm Ash\n     What can I do for you\n";
-        String exit = indent + "Bye, Hope to see you again soon!\n";
-        System.out.println(border + greeting + border);
+        String greeting = ui.getIndent() + "Hello! I'm Ash\n     What can I do for you\n";
+        String exit = ui.getIndent() + "Bye, Hope to see you again soon!\n";
+        System.out.println(ui.getBorder() + greeting + ui.getBorder());
 
         String input = sc.nextLine();
 
         while (input != null) {
             switch (input) {
                 case "Bye":
-                    System.out.println(border + exit + border);
-                    saveTasksToFile();
+                    System.out.println(ui.getBorder() + exit + ui.getBorder());
+                    storage.saveTasksToFile(taskList);
                     return;
                 case "list":
-                    System.out.println(border);
+                    System.out.println(ui.getBorder());
                     taskList.printList();
-                    System.out.println(border);
+                    System.out.println(ui.getBorder());
                     break;
                 default:
                     handleUserInput(input);
@@ -51,53 +57,53 @@ public class Ash {
             } else if (input.startsWith("delete")) {
                 handleDelete(input);
             } else {
-                System.out.print(border + indent);
+                System.out.print(ui.getBorder() + ui.getIndent());
                 System.out.println("Invalid command. Use todo, deadline, event, list, mark, unmark, delete.");
-                System.out.println(border);
+                System.out.println(ui.getBorder());
             }
         } catch (Exception e) {
-            System.out.print(border + indent);
+            System.out.print(ui.getBorder() + ui.getIndent());
             System.out.println("Error processing command: " + input);
-            System.out.println(border);
+            System.out.println(ui.getBorder());
         }
-        saveTasksToFile();  // Save after every change
+        storage.saveTasksToFile(taskList);
     }
 
     public static void handleMark(String input) {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
         task.markCompleted();
-        System.out.println(border + indent + "Nice! I've marked this task as done:");
-        System.out.print(indent);
+        System.out.println(ui.getBorder() + ui.getIndent() + "Nice! I've marked this task as done:");
+        System.out.print(ui.getIndent());
         task.printTask();
-        System.out.println(border);
+        System.out.println(ui.getBorder());
     }
 
     public static void handleUnmark(String input) {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
         task.unmarkCompleted();
-        System.out.println(border + indent + "OK, I've unmarked this task:");
-        System.out.print(indent);
+        System.out.println(ui.getBorder() + ui.getIndent() + "OK, I've unmarked this task:");
+        System.out.print(ui.getIndent());
         task.printTask();
-        System.out.println(border);
+        System.out.println(ui.getBorder());
     }
 
     public static void createToDo(String input) {
-        ToDo newTodo = new ToDo(input.substring(5));
+        ToDo newTodo = new ToDo(parser.parseToDo(input));
         taskList.addTask(newTodo);
         printTaskAdded(newTodo);
     }
 
     public static void createDeadline(String input) {
-        String[] temp = input.substring(9).split("/", 2);
+        String[] temp = parser.parseDeadline(input);
         Deadline newDeadline = new Deadline(temp[0], temp[1]);
         taskList.addTask(newDeadline);
         printTaskAdded(newDeadline);
     }
 
     public static void createEvent(String input) {
-        String[] temp = input.substring(6).split("/", 3);
+        String[] temp = parser.parseEvent(input);
         Event newEvent = new Event(temp[0], temp[1], temp[2]);
         taskList.addTask(newEvent);
         printTaskAdded(newEvent);
@@ -107,57 +113,18 @@ public class Ash {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
         taskList.deleteTask(task);
-        System.out.println(border + indent + "Noted. I've removed this task:");
-        System.out.print(indent);
+        System.out.println(ui.getBorder() + ui.getIndent() + "Noted. I've removed this task:");
+        System.out.print(ui.getIndent());
         task.printTask();
-        System.out.println(border);
+        System.out.println(ui.getBorder());
     }
 
     private static void printTaskAdded(Task task) {
-        System.out.println(border + indent + "Got it, I have added this task:");
-        System.out.print(indent);
+        System.out.println(ui.getBorder() + ui.getIndent() + "Got it, I have added this task:");
+        System.out.print(ui.getIndent());
         task.printTask();
-        System.out.println(indent + "Now you have " + taskList.size() + " tasks in the list.");
-        System.out.println(border);
-    }
-
-    public static void saveTasksToFile() {
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(FILE_PATH))) {
-            for (Task task : taskList.taskList) {
-                writer.write(task.toFileString() + "\n");
-            }
-        } catch (IOException e) {
-            System.out.println("Error saving tasks to file.");
-        }
-    }
-
-    public static void loadTasksFromFile() {
-        File file = new File(FILE_PATH);
-        if (!file.exists()) return;
-
-        try (Scanner scanner = new Scanner(file)) {
-            while (scanner.hasNextLine()) {
-                String[] data = scanner.nextLine().split("\\|");
-                Task task = null;
-                switch (data[0]) {
-                    case "T":
-                        task = new ToDo(data[2]);
-                        break;
-                    case "D":
-                        task = new Deadline(data[2], data[3]);
-                        break;
-                    case "E":
-                        task = new Event(data[2], data[3], data[4]);
-                        break;
-                }
-                if (task != null) {
-                    if (data[1].equals("1")) task.markCompleted();
-                    taskList.addTask(task);
-                }
-            }
-        } catch (IOException e) {
-            System.out.println("Error loading tasks from file.");
-        }
+        System.out.println(ui.getIndent() + "Now you have " + taskList.size() + " tasks in the list.");
+        System.out.println(ui.getBorder());
     }
 }
 
@@ -189,35 +156,6 @@ class Task {
 
     String toFileString() {
         return type.replace("[", "").replace("]", "") + "|" + (completed ? "1" : "0") + "|" + title;
-    }
-}
-
-class TaskList {
-    ArrayList<Task> taskList = new ArrayList<>();
-
-    Task getTask(int index) {
-        return taskList.get(index);
-    }
-
-    void addTask(Task task) {
-        taskList.add(task);
-    }
-
-    void deleteTask(Task task) {
-        taskList.remove(task);
-    }
-
-    void printList() {
-        int index = 1;
-        for (Task task : taskList) {
-            System.out.print("     " + index + ".");
-            task.printTask();
-            index++;
-        }
-    }
-
-    int size() {
-        return taskList.size();
     }
 }
 
@@ -274,3 +212,4 @@ class Event extends Task {
         return super.toFileString() + "|" + startTime + "|" + endTime;
     }
 }
+
