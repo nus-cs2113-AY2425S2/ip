@@ -1,5 +1,6 @@
 package ash.ui;
 
+
 /**
  * Parses user input to extract relevant information for different task types.
  */
@@ -20,6 +21,7 @@ public class Parser {
      * @param input the user input string
      * @return an array containing task description and deadline
      */
+
     public String[] parseDeadline(String input) {
         return input.substring(9).split("/", 2);
     }
@@ -34,3 +36,9 @@ public class Parser {
         return input.substring(6).split("/", 3);
     }
 }
+
+    public String parseFindKeyword(String input) {
+        return input.substring(5);
+    }
+}
+

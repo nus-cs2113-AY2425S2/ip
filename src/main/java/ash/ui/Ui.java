@@ -7,6 +7,7 @@ public class Ui {
     private String border = "     ____________________________________________________________\n";
     private String Indent = "     ";
 
+
     /**
      * Gets the indentation string.
      *
