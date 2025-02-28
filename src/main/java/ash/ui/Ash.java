@@ -1,5 +1,10 @@
-import java.io.*;
-import java.util.ArrayList;
+package ash.ui;
+
+import ash.ui.Parser;
+import ash.ui.Storage;
+import ash.ui.TaskList;
+
+
 import java.util.Scanner;
 
 public class Ash {
@@ -56,6 +61,8 @@ public class Ash {
                 createEvent(input);
             } else if (input.startsWith("delete")) {
                 handleDelete(input);
+            } else if(input.startsWith("find")) {
+                handleFind(input);
             } else {
                 System.out.print(ui.getBorder() + ui.getIndent());
                 System.out.println("Invalid command. Use todo, deadline, event, list, mark, unmark, delete.");
@@ -125,6 +132,11 @@ public class Ash {
         task.printTask();
         System.out.println(ui.getIndent() + "Now you have " + taskList.size() + " tasks in the list.");
         System.out.println(ui.getBorder());
+    }
+
+    public static void handleFind(String input) {
+        String keyword = parser.parseFindKeyword(input);
+        taskList.find(keyword);
     }
 }
 
