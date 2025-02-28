@@ -1,3 +1,5 @@
+package ash.ui;
+
 public class Ui {
     private String border = "     ____________________________________________________________\n";
     private String Indent = "     ";
