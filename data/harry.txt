@@ -1,3 +1,2 @@
-T | 1 | borrow book
-D | 0 | do homework | 2pm
-E | 0 | go home | 2pm | 4pm
+T | 0 | borrow book
+D | 0 | do homework | no idea :p

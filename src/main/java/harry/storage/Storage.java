@@ -1,4 +1,10 @@
-package harry.task;
+package harry.storage;
+
+import harry.task.Task;
+import harry.task.Todo;
+import harry.task.Deadline;
+import harry.task.Event;
+import harry.exception.HarryException;
 
 import java.io.*;
 import java.nio.file.Files;
@@ -8,15 +14,15 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class Storage {
-    private static final String DIRECTORY = "data";  // Storing data in project root
-    private static final String FILE_PATH = DIRECTORY + "/harry.txt";  // OS-independent path
+    private static final String DIRECTORY = "data";
+    private static final String FILE_PATH = DIRECTORY + "/harry.txt";
 
-    public ArrayList<Task> loadTasks() {
+    public ArrayList<Task> loadTasks(String filePath) throws HarryException {
         ArrayList<Task> tasks = new ArrayList<>();
-        Path filePath = Paths.get(FILE_PATH);
+        Path path = Paths.get(filePath);
 
-        if (!Files.exists(filePath)) {
-            return tasks; // Return empty list if file does not exist
+        if (!Files.exists(path)) {
+            return tasks;
         }
 
         try (BufferedReader reader = new BufferedReader(new FileReader(FILE_PATH))) {
@@ -33,25 +39,26 @@ public class Storage {
         return tasks;
     }
 
-    public void saveTasks(List<Task> tasks) {
+    public void saveTasks(List<Task> tasks) throws HarryException {
         try {
-            Files.createDirectories(Paths.get(DIRECTORY)); // Ensure directory exists
+            Files.createDirectories(Paths.get(DIRECTORY));
             FileWriter writer = new FileWriter(FILE_PATH);
             for (Task task : tasks) {
                 writer.write(task.toSaveFormat() + "\n");
             }
             writer.close();
         } catch (IOException e) {
-            System.out.println("Error saving tasks: " + e.getMessage());
+            throw new HarryException("Error saving tasks: " + e.getMessage());
         }
     }
 
     private Task parseTask(String line) {
         String[] parts = line.split(" \\| ");
         if (parts.length < 3) {
-            return null; // Invalid format
+            return null;
         }
         boolean isDone = parts[1].equals("1");
+
         return switch (parts[0]) {
             case "T" -> new Todo(parts[2], isDone);
             case "D" -> parts.length == 4 ? new Deadline(parts[2], parts[3], isDone) : null;
@@ -60,5 +67,6 @@ public class Storage {
         };
     }
 }
+
 
 
