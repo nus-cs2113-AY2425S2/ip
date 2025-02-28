@@ -3,16 +3,29 @@ package ash.ui;
 import java.io.*;
 import java.util.Scanner;
 
+/**
+ * Handles file storage operations for saving and loading tasks.
+ */
 public class Storage {
     private final String filePath;
 
+    /**
+     * Constructs a Storage object with the specified file path.
+     *
+     * @param filePath the file path to store tasks
+     */
     public Storage(String filePath) {
         this.filePath = filePath;
     }
 
+    /**
+     * Saves the tasks to a file.
+     *
+     * @param taskList the task list to save
+     */
     public void saveTasksToFile(TaskList taskList) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
-            for (Task task : taskList.getTasks()) { // Use a getter for encapsulation
+            for (Task task : taskList.getTasks()) {
                 writer.write(task.toFileString() + "\n");
             }
         } catch (IOException e) {
@@ -20,6 +33,11 @@ public class Storage {
         }
     }
 
+    /**
+     * Loads tasks from a file and adds them to the task list.
+     *
+     * @param taskList the task list to populate with loaded tasks
+     */
     public void loadTasksFromFile(TaskList taskList) {
         File file = new File(filePath);
         if (!file.exists()) return;
