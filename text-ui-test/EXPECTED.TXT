@@ -1,7 +1,71 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+   _______________________________
+    Hello! I'm Mon
+    What can I do for you?
+   _______________________________
+   _______________________________
+    Got it. I've added this task:
+      [T][ ] borrow book
+    Now you have 1 in the list.
+   _______________________________
+   _______________________________
+    Here are the tasks in your list:
+    1.[T][ ] borrow book
+   _______________________________
+   _______________________________
+    Got it. I've added this task:
+      [D][ ] return book (by: Sunday)
+    Now you have 2 in the list.
+   _______________________________
+   _______________________________
+    Please enter a valid task ID. There are currently 2 items in the list.
+   _______________________________
+   _______________________________
+    Nice! Marked as Done:
+      [D][X] return book (by: Sunday)
+   _______________________________
+   _______________________________
+    Got it. I've added this task:
+      [E][ ] project meeting(from: Mon 2pm to: 4pm)
+    Now you have 3 in the list.
+   _______________________________
+   _______________________________
+    Nice! Marked as Done:
+      [E][X] project meeting(from: Mon 2pm to: 4pm)
+   _______________________________
+   _______________________________
+    Here are the tasks in your list:
+    1.[T][ ] borrow book
+    2.[D][X] return book (by: Sunday)
+    3.[E][X] project meeting(from: Mon 2pm to: 4pm)
+   _______________________________
+   _______________________________
+    Oh no! Unmarked:
+      [D][ ] return book (by: Sunday)
+   _______________________________
+   _______________________________
+    Here are the tasks in your list:
+    1.[T][ ] borrow book
+    2.[D][ ] return book (by: Sunday)
+    3.[E][X] project meeting(from: Mon 2pm to: 4pm)
+   _______________________________
+   _______________________________
+    Invalid command. Please use the correct format:
 
+    - mark <number> – Mark an item as completed
+    - unmark <number> – Unmark a completed item
+    - list – Show all items
+    - todo <item> – Add a to-do item
+    - deadline <task> /by <time> – Add a task with a deadline
+    - event <task> /from <start> /to <end> – Add an event with a start and end time
+
+    Check your input and try again!
+   _______________________________
+   _______________________________
+    Invalid deadline format. Use: deadline <task> /by <time>
+   _______________________________
+   _______________________________
+    Invalid event format. Use: event <task> /from <start> /to <end>
+   _______________________________
+   _______________________________
+    Bye! See you again!
+   _______________________________
