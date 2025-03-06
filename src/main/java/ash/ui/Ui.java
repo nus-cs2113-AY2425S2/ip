@@ -24,8 +24,4 @@ public class Ui {
    String getBorder(){
        return border;
    }
-
-
-
-
 }

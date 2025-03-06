@@ -4,9 +4,7 @@ import java.io.*;
 import java.util.Scanner;
 
 /**
- * Gets the border string.
- *
- * @return the border string
+ * Handles file storage operations for saving and loading tasks.
  */
 public class Storage {
     private final String filePath;
@@ -27,7 +25,7 @@ public class Storage {
      */
     public void saveTasksToFile(TaskList taskList) {
         try (BufferedWriter writer = new BufferedWriter(new FileWriter(filePath))) {
-            for (Task task : taskList.getTasks()) { // Use a getter for encapsulation
+            for (Task task : taskList.getTasks()) {
                 writer.write(task.toFileString() + "\n");
             }
         } catch (IOException e) {

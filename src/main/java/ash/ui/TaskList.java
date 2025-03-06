@@ -1,13 +1,11 @@
 package ash.ui;
-
 import java.util.ArrayList;
-import ash.ui.Task;
 
 /**
  * Manages a list of tasks, allowing adding, deleting, and retrieving tasks.
  */
 public class TaskList {
-    ArrayList<Task> taskList = new ArrayList<>();
+    private ArrayList<Task> taskList = new ArrayList<>();
 
     /**
      * Retrieves a task by index.
