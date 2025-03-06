@@ -1,2 +1,2 @@
-T | 0 | borrow book
-D | 0 | do homework | no idea :p
+T | 1 | borrow book
+T | 0 | eat shit
