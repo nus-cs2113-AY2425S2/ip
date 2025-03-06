@@ -1,10 +1,15 @@
 package harry.tasklist;
 
 import harry.task.Task;
+import harry.task.Deadline;
+import harry.task.Event;
 import harry.ui.Ui;
 import harry.exception.HarryException;
 import java.util.ArrayList;
 import java.util.List;
+import java.time.LocalDate;
+import java.util.stream.Collectors;
+
 
 public class TaskList {
     private final List<Task> tasks;
@@ -59,6 +64,13 @@ public class TaskList {
 
     public List<Task> getTasks() {
         return tasks;
+    }
+
+    public List<Task> findByDate(LocalDate date) {
+        return tasks.stream()
+                .filter(task -> (task instanceof Deadline && ((Deadline) task).isOnDate(date)) ||
+                        (task instanceof Event && ((Event) task).isOnDate(date)))
+                .collect(Collectors.toList());
     }
 
     private boolean isValidIndex(int index) {
