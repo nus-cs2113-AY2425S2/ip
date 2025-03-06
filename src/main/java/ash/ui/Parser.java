@@ -1,8 +1,10 @@
 package ash.ui;
 
 
+
 /**
  * Parses user input to extract relevant information for different task types.
+
  */
 public class Parser {
     /**
@@ -11,7 +13,9 @@ public class Parser {
      * @param input the user input string
      * @return the extracted task description
      */
+
     public String parseToDo(String input) {
+
         return input.substring(5);
     }
 

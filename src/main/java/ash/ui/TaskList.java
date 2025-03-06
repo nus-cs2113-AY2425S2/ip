@@ -1,7 +1,5 @@
 package ash.ui;
-
 import java.util.ArrayList;
-
 
 /**
  * Manages a list of tasks, allowing adding, deleting, and retrieving tasks.
@@ -19,13 +17,11 @@ public class TaskList {
         return taskList.get(index);
     }
 
-
     /**
      * Adds a task to the list.
      *
      * @param task the task to add
      */
-
     void addTask(Task task) {
         taskList.add(task);
     }
@@ -35,7 +31,6 @@ public class TaskList {
      *
      * @param task the task to delete
      */
-
     void deleteTask(Task task) {
         taskList.remove(task);
     }
@@ -43,7 +38,6 @@ public class TaskList {
     /**
      * Prints all tasks in the list.
      */
-
     void printList() {
         int index = 1;
         for (Task task : taskList) {
@@ -58,7 +52,6 @@ public class TaskList {
      *
      * @return the size of the task list
      */
-
     int size() {
         return taskList.size();
     }
@@ -68,7 +61,6 @@ public class TaskList {
      *
      * @return the list of tasks
      */
-
     public ArrayList<Task> getTasks() {
         return taskList;
     }
