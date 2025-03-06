@@ -48,6 +48,21 @@ public abstract class Task {
         this.isDone = false;
     }
 
+    /**
+     * Returns the description of the task.
+     *
+     * @return The task description.
+     */
+    public String getDescription() {
+        return description;
+    }
+
+    /**
+     * Returns a string representation of the task.
+     * The string includes the status icon (whether the task is done) and the task description.
+     *
+     * @return A string representation of the task.
+     */
     @Override
     public String toString() {
         return "[" + getStatusIcon() + "] " + description;

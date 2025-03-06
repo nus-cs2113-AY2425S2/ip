@@ -44,7 +44,7 @@ public class Storage {
                 }
             }
         } catch (IOException e) {
-            System.out.println("Error loading tasks: " + e.getMessage());
+            throw new HarryException("Error loading tasks: " + e.getMessage());
         }
         return tasks;
     }
@@ -73,22 +73,24 @@ public class Storage {
      *
      * @param line A string representing a stored task.
      * @return A Task object or null if the format is invalid.
+     * @throws HarryException If the task format is invalid.
      */
-    private Task parseTask(String line) {
+    private Task parseTask(String line) throws HarryException {
         String[] parts = line.split(" \\| ");
         if (parts.length < 3) {
-            return null;
+            throw new HarryException("Invalid task format: " + line);
         }
         boolean isDone = parts[1].equals("1");
 
         return switch (parts[0]) {
             case "T" -> new Todo(parts[2], isDone);
-            case "D" -> parts.length == 4 ? new Deadline(parts[2], parts[3], isDone) : null;
+            case "D" -> parts.length == 4 ? new Deadline(parts[2], parts[3], isDone) : null;  // Handle 'D' case
             case "E" -> parts.length == 5 ? new Event(parts[2], parts[3], parts[4], isDone) : null;
             default -> null;
         };
     }
 }
+
 
 
 
