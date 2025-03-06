@@ -1,2 +1,4 @@
 T | 0 | borrow book
-D | 0 | do homework | no idea :p
+T | 0 | eat food
+T | 1 | buy food
+D | 0 | buy food | 2pm

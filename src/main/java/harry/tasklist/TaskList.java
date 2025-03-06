@@ -5,6 +5,7 @@ import harry.ui.Ui;
 import harry.exception.HarryException;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class TaskList {
     private final List<Task> tasks;
@@ -59,6 +60,18 @@ public class TaskList {
 
     public List<Task> getTasks() {
         return tasks;
+    }
+
+    public void findTasks(String keyword, Ui ui) {
+        List<Task> matchingTasks = tasks.stream()
+                .filter(task -> task.getDescription().toLowerCase().contains(keyword.toLowerCase()))
+                .collect(Collectors.toList());
+
+        if (matchingTasks.isEmpty()) {
+            ui.showMessage("No matching tasks found.");
+        } else {
+            ui.showMatchingTasks(matchingTasks);
+        }
     }
 
     private boolean isValidIndex(int index) {
