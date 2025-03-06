@@ -5,10 +5,20 @@ import harry.exception.HarryException;
 import harry.task.Todo;
 import harry.task.Event;
 import harry.task.Deadline;
-
 import java.time.LocalDate;
 
+/**
+ * Parses user input and returns the corresponding command.
+ */
 public class Parser {
+
+    /**
+     * Parses user input and returns a Command object.
+     *
+     * @param userInput The user input string.
+     * @return The corresponding Command object.
+     * @throws HarryException If the command is invalid.
+     */
     public static Command parse(String userInput) throws HarryException {
         String[] parts = userInput.split(" ", 2);
         String commandType = parts[0];

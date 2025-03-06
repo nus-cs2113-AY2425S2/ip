@@ -13,10 +13,20 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
+/**
+ * Handles loading and saving tasks to a file.
+ */
 public class Storage {
     private static final String DIRECTORY = "data";
     private static final String FILE_PATH = DIRECTORY + "/harry.txt";
 
+    /**
+     * Loads tasks from a file.
+     *
+     * @param filePath The file path to load tasks from.
+     * @return A list of tasks loaded from storage.
+     * @throws HarryException If an error occurs during file reading.
+     */
     public ArrayList<Task> loadTasks(String filePath) throws HarryException {
         ArrayList<Task> tasks = new ArrayList<>();
         Path path = Paths.get(filePath);
@@ -39,6 +49,12 @@ public class Storage {
         return tasks;
     }
 
+    /**
+     * Saves tasks to a file.
+     *
+     * @param tasks The list of tasks to save.
+     * @throws HarryException If an error occurs during file writing.
+     */
     public void saveTasks(List<Task> tasks) throws HarryException {
         try {
             Files.createDirectories(Paths.get(DIRECTORY));
@@ -52,6 +68,13 @@ public class Storage {
         }
     }
 
+    /**
+     * Parses a line from the storage file into a Task object.
+     *
+     * @param line A string representing a stored task.
+     * @return A Task object or null if the format is invalid.
+     * @throws HarryException If the task format is invalid.
+     */
     private Task parseTask(String line) throws HarryException {
         String[] parts = line.split(" \\| ");
         if (parts.length < 3) {

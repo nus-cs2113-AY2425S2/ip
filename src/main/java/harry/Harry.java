@@ -7,6 +7,9 @@ import harry.ui.Ui;
 import harry.command.Command;
 import harry.parser.Parser;
 
+/**
+ * The main class for the Harry task manager application.
+ */
 public class Harry {
 
     private final Storage storage;
@@ -14,6 +17,9 @@ public class Harry {
     private final Ui ui;
     private static final String FILE_PATH = "data/harry.txt";
 
+    /**
+     * Constructs a Harry instance, initializing UI, storage, and task list.
+     */
     public Harry() {
         ui = new Ui();
         storage = new Storage();
@@ -25,6 +31,9 @@ public class Harry {
         }
     }
 
+    /**
+     * Runs the main execution loop for handling user commands.
+     */
     public void run() {
         ui.showWelcome();
         boolean isExit = false;
@@ -43,6 +52,11 @@ public class Harry {
         }
     }
 
+    /**
+     * The main entry point of the application.
+     *
+     * @param args Command-line arguments (not used).
+     */
     public static void main(String[] args) {
         new Harry().run();
     }
