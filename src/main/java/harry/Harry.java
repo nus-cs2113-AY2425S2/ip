@@ -16,9 +16,9 @@ public class Harry {
 
     public Harry() {
         ui = new Ui();
-        storage = new Storage(); // Use default constructor of Storage
+        storage = new Storage();
         try {
-            tasks = new TaskList(storage.loadTasks(FILE_PATH)); // Pass file path to loadTasks
+            tasks = new TaskList(storage.loadTasks(FILE_PATH));
         } catch (HarryException e) {
             ui.showLoadingError();
             tasks = new TaskList();
@@ -31,7 +31,7 @@ public class Harry {
         while (!isExit) {
             try {
                 String fullCommand = ui.readCommand();
-                ui.showLine(); // show the divider line
+                ui.showLine();
                 Command c = Parser.parse(fullCommand);
                 c.execute(tasks, ui, storage);
                 isExit = c.isExit();

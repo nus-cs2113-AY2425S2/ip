@@ -1,10 +1,13 @@
 package harry.tasklist;
 
 import harry.task.Task;
+import harry.task.Deadline;
+import harry.task.Event;
 import harry.ui.Ui;
 import harry.exception.HarryException;
 import java.util.ArrayList;
 import java.util.List;
+import java.time.LocalDate;
 import java.util.stream.Collectors;
 
 public class TaskList {
@@ -24,7 +27,7 @@ public class TaskList {
     }
 
     public void deleteTask(int index, Ui ui) throws HarryException {
-        if (isValidIndex(index)) { // Fix: Remove negation
+        if (isValidIndex(index)) {
             Task removedTask = tasks.remove(index);
             ui.showTaskDeleted(removedTask, tasks.size());
         } else {
@@ -33,7 +36,7 @@ public class TaskList {
     }
 
     public void markTask(int index, Ui ui) throws HarryException {
-        if (isValidIndex(index)) { // Fix: Remove negation
+        if (isValidIndex(index)) {
             tasks.get(index).markAsDone();
             ui.showTaskMarked(tasks.get(index));
         } else {
@@ -42,7 +45,7 @@ public class TaskList {
     }
 
     public void unmarkTask(int index, Ui ui) throws HarryException {
-        if (isValidIndex(index)) { // Fix: Remove negation
+        if (isValidIndex(index)) {
             tasks.get(index).markAsNotDone();
             ui.showTaskUnmarked(tasks.get(index));
         } else {
@@ -74,9 +77,17 @@ public class TaskList {
         }
     }
 
+    public List<Task> findByDate(LocalDate date) {
+        return tasks.stream()
+                .filter(task -> (task instanceof Deadline && ((Deadline) task).isOnDate(date)) ||
+                        (task instanceof Event && ((Event) task).isOnDate(date)))
+                .collect(Collectors.toList());
+    }
+
     private boolean isValidIndex(int index) {
         return index >= 0 && index < tasks.size();
     }
 }
+
 
 
