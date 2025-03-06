@@ -1,13 +1,9 @@
 package ash.ui;
-
-
 import java.io.*;
 import java.util.ArrayList;
 import ash.ui.Parser;
 import ash.ui.Storage;
 import ash.ui.TaskList;
-
-
 
 import java.util.Scanner;
 
@@ -140,7 +136,13 @@ public class Ash {
 
     public static void handleFind(String input) {
         String keyword = parser.parseFindKeyword(input);
-        taskList.find(keyword);
+        try{
+            taskList.find(keyword);
+            System.out.println(ui.getBorder());
+        } catch (Exception e){
+            System.out.print(ui.getBorder() + ui.getIndent() + "Keyword not found." + ui.getBorder());
+        }
+
     }
 }
 

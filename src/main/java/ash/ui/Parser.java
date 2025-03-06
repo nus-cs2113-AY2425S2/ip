@@ -1,10 +1,7 @@
 package ash.ui;
 
-
-
 /**
  * Parses user input to extract relevant information for different task types.
-
  */
 public class Parser {
     /**
@@ -39,10 +36,9 @@ public class Parser {
     public String[] parseEvent(String input) {
         return input.substring(6).split("/", 3);
     }
-}
 
     public String parseFindKeyword(String input) {
-        return input.substring(5);
+        String keyword = input.substring(6);
+        return keyword;
     }
 }
-
