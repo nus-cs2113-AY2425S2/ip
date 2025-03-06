@@ -43,6 +43,11 @@ public class Parser {
                 }
                 String[] eventDetails = parts[1].split(" /from | /to ", 3);
                 return new AddCommand(new Event(eventDetails[0], eventDetails[1], eventDetails[2]));
+            case "find":
+                if (parts.length < 2) {
+                    throw new HarryException("Please specify a keyword to search.");
+                }
+                return new FindCommand(parts[1]);
             case "findByDate":
                 if (parts.length < 2 || parts[1].trim().isEmpty()) {
                     throw new HarryException("Oops! Please specify a date. Use: findByDate yyyy-MM-dd");

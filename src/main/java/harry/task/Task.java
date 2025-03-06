@@ -28,7 +28,10 @@ public abstract class Task {
         this.isDone = false;
     }
 
-    // override toString method to display task with status
+    public String getDescription() { // ✅ Add this method
+        return description;
+    }
+
     @Override
     public String toString() {
         return "[" + getStatusIcon() + "] " + description;
