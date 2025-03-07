@@ -1,7 +1,38 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Hello..... I'm Snorlax.Snorlax.....
+     What can I do for you?
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Ok..... I have added this "todo" task.....
+     [T][ ] borrow book
+     You now have 1 tasks in the list...
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Here are the tasks in the list:
+     1. [T][ ] borrow book
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Ok..... I have added this "deadline" task.....
+     [D][ ] return book (by: Sunday)
+     You now have 2 tasks in the list...
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Ok..... I have added this "event" task.....
+     [E][ ] project meeting (from: Mon 2pm to: 4pm)
+     You now have 3 tasks in the list...
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Ok..... I have added this "deadline" task.....
+     [D][ ] do homework (by: no idea :-p)
+     You now have 4 tasks in the list...
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Here are the tasks in the list:
+     1. [T][ ] borrow book
+     2. [D][ ] return book (by: Sunday)
+     3. [E][ ] project meeting (from: Mon 2pm to: 4pm)
+     4. [D][ ] do homework (by: no idea :-p)
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
+     Bye..... see you soon....
+     zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
