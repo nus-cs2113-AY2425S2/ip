@@ -1,0 +1,23 @@
+todo Homework
+deadline Graded assignment 2 /by 2025-02-25
+event Birthday Party /from 1st June 5.00pm /to 2nd June 12.00pm
+find graded
+list
+mark 2
+list
+mark 1
+list
+unmark 1
+unmark 2
+list
+mark 2
+delete 2
+list
+todo
+deadline
+event
+deadline Important task
+event Meeting with clients
+delete 1
+delete 1
+bye
