@@ -1,0 +1,49 @@
+list
+todo read book
+todo borrow book
+event project meeting /from Mon 2pm /to 4pm
+deadline return book /by Sunday
+event gaming /to Mon 11pm /from 5pm
+list
+mark 1
+list
+mark 2
+mark 3
+list
+unmark 3
+list
+mark 3
+list
+unmark 3
+unmark 1
+unmark 2
+list
+delete 1
+list
+delete 5
+delete 4
+list
+delete 2
+list
+delete 1
+delete 1
+list
+todo
+deadline
+deadline noBy
+deadline noBy /hi
+deadline noBy /hi fdsf
+event
+event test
+event test /from
+event test /to
+event test /from fds
+event test /to fsadf
+event test /from test /to
+event test /from test /taa
+event test /fdsa test /to
+event test /fds 123  /fsd 21
+
+dfksalf
+blah
+bye

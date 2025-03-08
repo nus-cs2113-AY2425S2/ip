@@ -1,7 +1,199 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
-
+   ____________________________________________________________
+   Hello from
+     __  __ _       _
+    |  \/  (_)_ __ (_) ___  _ __
+    | |\/| | | '_ \| |/ _ \| '_ \
+    | |  | | | | | | | (_) | | | |
+    |_|  |_|_|_| |_|_|\___/|_| |_|
+   
+   ____________________________________________________________
+   Hello! I'm [Minion]
+   ____________________________________________________________
+   What can I do for you?
+   ____________________________________________________________
+   ____________________________________________________________
+   Here are the tasks in your list:
+   ____________________________________________________________
+   ____________________________________________________________
+   Got it. I've added this task:
+     [T][ ] read book
+   Now you have 1 task(s) in the list.
+   ____________________________________________________________
+   ____________________________________________________________
+   Got it. I've added this task:
+     [T][ ] borrow book
+   Now you have 2 task(s) in the list.
+   ____________________________________________________________
+   ____________________________________________________________
+   Got it. I've added this task:
+     [E][ ] project meeting (from: Mon 2pm to: 4pm)
+   Now you have 3 task(s) in the list.
+   ____________________________________________________________
+   ____________________________________________________________
+   Got it. I've added this task:
+     [D][ ] return book (by: Sunday)
+   Now you have 4 task(s) in the list.
+   ____________________________________________________________
+   ____________________________________________________________
+   Got it. I've added this task:
+     [E][ ] gaming (from: 5pm to: Mon 11pm)
+   Now you have 5 task(s) in the list.
+   ____________________________________________________________
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][ ] read book
+   2.[T][ ] borrow book
+   3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   Nice! I've marked this task as done:
+     [X] read book
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][X] read book
+   2.[T][ ] borrow book
+   3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   Nice! I've marked this task as done:
+     [X] borrow book
+   Nice! I've marked this task as done:
+     [X] project meeting
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][X] read book
+   2.[T][X] borrow book
+   3.[E][X] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   OK, I've marked this task as not done yet:
+     [ ] project meeting
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][X] read book
+   2.[T][X] borrow book
+   3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   Nice! I've marked this task as done:
+     [X] project meeting
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][X] read book
+   2.[T][X] borrow book
+   3.[E][X] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   OK, I've marked this task as not done yet:
+     [ ] project meeting
+   OK, I've marked this task as not done yet:
+     [ ] read book
+   OK, I've marked this task as not done yet:
+     [ ] borrow book
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][ ] read book
+   2.[T][ ] borrow book
+   3.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   4.[D][ ] return book (by: Sunday)
+   5.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   Noted. I've removed this task:
+   [ ] read book
+   Now you have 4 task(s) in the list.
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][ ] borrow book
+   2.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   3.[D][ ] return book (by: Sunday)
+   4.[E][ ] gaming (from: 5pm to: Mon 11pm)
+   ____________________________________________________________
+   Invalid Selection!
+   Noted. I've removed this task:
+   [ ] gaming
+   Now you have 3 task(s) in the list.
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][ ] borrow book
+   2.[E][ ] project meeting (from: Mon 2pm to: 4pm)
+   3.[D][ ] return book (by: Sunday)
+   ____________________________________________________________
+   Noted. I've removed this task:
+   [ ] project meeting
+   Now you have 2 task(s) in the list.
+   ____________________________________________________________
+   Here are the tasks in your list:
+   1.[T][ ] borrow book
+   2.[D][ ] return book (by: Sunday)
+   ____________________________________________________________
+   Noted. I've removed this task:
+   [ ] borrow book
+   Now you have 1 task(s) in the list.
+   Noted. I've removed this task:
+   [ ] return book
+   Now you have 0 task(s) in the list.
+   ____________________________________________________________
+   Here are the tasks in your list:
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! Todos must contain (1) description
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The deadlines must include (1) description and (2) done by datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The deadlines must include (1) description and (2) done by datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! I don't understand this: /hi
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! I don't understand this: /hi fdsf
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! The events must include (1) description, (2) from datetime and (3) to datetime
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! to datetime is empty
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! I don't understand this: /taa
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! I don't understand this: /fdsa test 
+   ____________________________________________________________
+   ____________________________________________________________
+   Ahhh!!! I don't understand this: /fds 123  
+   ____________________________________________________________
+   ____________________________________________________________
+   OOPS!!! I'm sorry, but I don't know what that means :-(
+   ____________________________________________________________
+   ____________________________________________________________
+   OOPS!!! I'm sorry, but I don't know what that means :-(
+   ____________________________________________________________
+   ____________________________________________________________
+   OOPS!!! I'm sorry, but I don't know what that means :-(
+   ____________________________________________________________
+   ____________________________________________________________
+   Bye. Hope to see you again soon!
+   ____________________________________________________________
