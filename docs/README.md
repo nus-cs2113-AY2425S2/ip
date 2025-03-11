@@ -9,7 +9,7 @@ Harry is a desktop chatbot application designed to help users manage tasks effic
 3. Move the file to your desired folder.
 4. Open a command terminal, navigate to the folder, and run the application using:
    ```
-   java -jar Harry.jar
+   java -jar ip.jar
    ```
 5. A CLI window should appear, allowing you to start entering commands.
 
