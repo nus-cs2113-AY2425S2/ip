@@ -32,6 +32,7 @@ public class Storage {
         Path path = Paths.get(filePath);
 
         if (!Files.exists(path)) {
+            System.out.println("File not found: " + filePath);
             return tasks;
         }
 
@@ -44,6 +45,7 @@ public class Storage {
                 }
             }
         } catch (IOException e) {
+            System.out.println("Error reading file: " + e.getMessage());
             throw new HarryException("Error loading tasks: " + e.getMessage());
         }
         return tasks;
@@ -84,7 +86,7 @@ public class Storage {
 
         return switch (parts[0]) {
             case "T" -> new Todo(parts[2], isDone);
-            case "D" -> parts.length == 4 ? new Deadline(parts[2], parts[3], isDone) : null;  // Handle 'D' case
+            case "D" -> parts.length == 4 ? new Deadline(parts[2], parts[3], isDone) : null;
             case "E" -> parts.length == 5 ? new Event(parts[2], parts[3], parts[4], isDone) : null;
             default -> null;
         };

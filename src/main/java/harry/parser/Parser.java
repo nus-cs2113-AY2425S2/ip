@@ -1,6 +1,14 @@
 package harry.parser;
 
-import harry.command.*;
+import harry.command.AddCommand;
+import harry.command.Command;
+import harry.command.DeleteCommand;
+import harry.command.ExitCommand;
+import harry.command.FindByDateCommand;
+import harry.command.FindCommand;
+import harry.command.ListCommand;
+import harry.command.MarkCommand;
+import harry.command.UnmarkCommand;
 import harry.exception.HarryException;
 import harry.task.Todo;
 import harry.task.Event;
@@ -55,12 +63,12 @@ public class Parser {
                 return new AddCommand(new Event(eventDetails[0], eventDetails[1], eventDetails[2]));
             case "find":
                 if (parts.length < 2) {
-                    throw new HarryException("Please specify a keyword to search.");
+                    throw new HarryException("Please specify a keyword to search. Use: find [keyword]");
                 }
                 return new FindCommand(parts[1]);
             case "findByDate":
                 if (parts.length < 2 || parts[1].trim().isEmpty()) {
-                    throw new HarryException("Oops! Please specify a date. Use: findByDate yyyy-MM-dd");
+                    throw new HarryException("Oops! Please specify a date. Use: findByDate [yyyy-MM-dd]");
                 }
                 try {
                     LocalDate date = LocalDate.parse(parts[1]);

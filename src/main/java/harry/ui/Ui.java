@@ -11,7 +11,7 @@ public class Ui {
     private final Scanner scanner;
 
     /**
-     * Constructs a Ui instance with a Scanner for reading input.
+     * Constructs an Ui instance with a Scanner for reading input.
      */
     public Ui() {
         this.scanner = new Scanner(System.in);
