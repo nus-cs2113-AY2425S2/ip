@@ -1,26 +1,95 @@
-# Duke project template
+# Juke User Guide
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+This guide provides an overview of the commands and features available in our todo list assistant, "Juke"
 
-## Setting up in Intellij
+## Table of Contents
+1. [Overview](#overview)
+2. [Installation](#installation)
+3. [Usage](#usage)
+   - [Adding Tasks](#adding-tasks)
+   - [Managing Tasks](#managing-tasks)
+   - [Searching Tasks](#searching-tasks)
+4. [Commands Reference](#commands-reference)
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Overview
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+This application is a task manager that supports adding, listing, marking, unmarking, deleting, and searching tasks. Tasks are of three types:
+- Todo
+- Deadline
+- Event
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+## Installation
+
+1. Ensure you have Java installed (Java 17 preferred).
+2. Download the latest JAR file from the repository's release page
+3. Open Powershell or Command Prompt in the same directory where the JAR file is saved
+4. Run the program with the command `java -jar Juke.jar`'
+5. You should see the following output `Hello! I'm Juke Excited to talk to you! :)`
+
+## Usage
+
+### Adding Tasks
+
+- **Todo:**  
+  `todo Buy groceries`  
+  Adds a new todo task with the description "Buy groceries".
+
+- **Deadline:**  
+  `deadline Submit report /by 2023-12-31`  
+  Adds a deadline task with the description "Submit report" and deadline "2023-12-31".
+
+- **Event:**  
+  `event Conference /from 2023-12-01 /to 2023-12-03`  
+  Adds an event with the description "Conference" starting on "2023-12-01" and ending on "2023-12-03".
+
+### Managing Tasks
+
+- **Mark Task as Completed:**  
+  `mark 1`  
+  Marks task number 1 as completed.
+
+- **Unmark Task:**  
+  `unmark 1`  
+  Marks task number 1 as incomplete.
+
+- **Delete Task:**  
+  `delete 1`  
+  Deletes task number 1.
+
+- **List Tasks:**  
+  `list`  
+  Displays all tasks in the task list.
+
+- **Clear Task List:**  
+  `clear`  
+  Clears all tasks from the list.
+
+- **Exit Application:**  
+  `bye`  
+  Exits the application.
+
+### Searching Tasks
+
+- **Search:**  
+  `search keyword`  
+  Searches for tasks containing the specified keyword in the description.
+
+## Commands Reference
+
+| Command            | Format                                           | Description                                      |
+| ------------------ | ------------------------------------------------ | ------------------------------------------------ |
+| **todo**           | `todo <task description>`                        | Adds a new todo task.                            |
+| **deadline**       | `deadline <task description> /by <yyyy-MM-dd>`   | Adds a new deadline task.                        |
+| **event**          | `event <task description> /from <yyyy-MM-dd> /to <yyyy-MM-dd>` | Adds a new event task.                   |
+| **mark**           | `mark <task number>`                             | Marks a task as completed.                       |
+| **unmark**         | `unmark <task number>`                           | Marks a task as incomplete.                      |
+| **delete**         | `delete <task number>`                           | Deletes a task from the list.                    |
+| **list**           | `list`                                           | Lists all tasks.                                 |
+| **search**         | `search <keyword>`                               | Searches tasks by keyword.                       |
+| **clear**          | `clear`                                          | Clears the task list.                            |
+| **bye**            | `bye`                                            | Exits the application.                           |
+| **help**           | `help`                                           | Displays help information.                       |
+
+---
+
+This user guide helps you understand the application's basic functionality and how to interact with it using the provided commands.
