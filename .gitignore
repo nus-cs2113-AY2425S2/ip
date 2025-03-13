@@ -3,6 +3,11 @@
 /out/
 /*.iml
 
+# Data files
+/data/
+/data/hachi.txt
+/text-ui-test/data
+
 # Gradle build files
 /.gradle/
 /build/
@@ -12,6 +17,9 @@ src/main/resources/docs/
 .DS_Store
 *.iml
 bin/
+
+#Class file
+out/production/ip/Hachi.class
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
