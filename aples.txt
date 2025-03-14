@@ -1,0 +1,4 @@
+T|0|exercise
+E|0| go nus |11am |1pm
+E|0|holiday |1st April |2nd April
+D|0|assignment|2025-01-01T23:59
