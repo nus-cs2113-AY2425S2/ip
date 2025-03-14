@@ -1,0 +1,3 @@
+T | 0 | getup
+E | 1 | svt | tues | thurs
+T | 0 | book
