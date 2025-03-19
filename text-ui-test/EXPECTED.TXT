@@ -1,7 +1,3344 @@
-Hello from
- ____        _        
-|  _ \ _   _| | _____ 
-| | | | | | | |/ / _ \
-| |_| | |_| |   <  __/
-|____/ \__,_|_|\_\___|
+----------------------------------------------------------------------------------------
+    Starting...
 
+    saved_task_arraylist.txt file is not found.
+
+----------------------------------------------------------------------------------------
+Hello from
+ __    __    _________
+|  |  |  |  |   ___   |
+ \  \/  /   |  |  _|  |
+  \    /    |  |_|    |
+   |  |     |______   \
+   |__|            \___\
+
+
+Hello! I'm Yq.
+What can I do for you?
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to print.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to mark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to unmark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to mark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to delete.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to mark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to mark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to delete.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to find.
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to unmark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to unmark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The task list is empty. There is nothing to unmark.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Todo' command is valid.
+
+    Got it. I have added this task to the task list:
+        [T][ ] add todo task
+    Now you have 1 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    There is an existing Todo task in the task arraylist.
+    Duplicate Todo task is not allowed.
+    Please enter a valid 'todo' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Deadline' command is valid.
+
+    Got it. I have added this task to the task list:
+        [D][ ] add deadline task (by: THU 06-Mar-2025)
+    Now you have 2 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unable to detect any date. Please key in an appropriate date with the specified format.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    There is an existing Deadline task in the task arraylist.
+    Duplicate deadline task is not allowed.
+    Please enter a valid 'deadline' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Here are the tasks in your list:
+    1. [T][ ] add todo task
+    2. [D][ ] add deadline task (by: THU 06-Mar-2025)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be marked cannot be missing from the 'mark' command.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    A valid integer, which represents the index of the task to be marked, must be 1 or above and nothing
+    else must be present after the 'mark' word.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be marked cannot be out of range.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be marked cannot be out of range.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be marked cannot be out of range.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    Nice! I've marked this task as done:
+        [T][X] add todo task
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    The task "add todo task" has already been marked as done.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    Nice! I've marked this task as done:
+        [D][X] add deadline task (by: THU 06-Mar-2025)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be marked cannot be out of range.
+    Please enter a valid 'mark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Here are the tasks in your list:
+    1. [T][X] add todo task
+    2. [D][X] add deadline task (by: THU 06-Mar-2025)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be unmarked cannot be missing from the 'unmark' command.
+    Please enter a valid 'unmark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    A valid integer, which represents the index of the task to be unmarked, must be 1 or above and
+    nothing else must be present after the 'unmark' word.
+    Please enter a valid 'unmark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be unmarked cannot be out of range.
+    Please enter a valid 'unmark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be unmarked cannot be out of range.
+    Please enter a valid 'unmark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'unmark' command is valid.
+
+    OK, I've marked this task as not done yet:
+        [T][ ] add todo task
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'unmark' command is valid.
+
+    OK, I've marked this task as not done yet:
+        [D][ ] add deadline task (by: THU 06-Mar-2025)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be unmarked cannot be out of range.
+    Please enter a valid 'unmark' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unknown option: giwegi
+    Please enter a valid option.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unknown option: lsit
+    Please enter a valid option.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unknown option: ybe
+    Please enter a valid option.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Todo' command is valid.
+
+    Got it. I have added this task to the task list:
+        [T][ ] CS2113 A level-4 increment
+    Now you have 3 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Deadline' command is valid.
+
+    Got it. I have added this task to the task list:
+        [D][ ] Update Text-ui-test (by: THU 06-Mar-2025 8.00pm)
+    Now you have 4 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unable to detect any date. Please key in an appropriate date with the specified format.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Event' command is valid.
+
+    Got it. I have added this task to the task list:
+        [E][ ] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+    Now you have 5 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    There is an existing Event task in the task arraylist.
+    Duplicate Event task is not allowed.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    'Todo' command is valid.
+
+    Got it. I have added this task to the task list:
+        [T][ ] GET AN INTERNSHIP!!!
+    Now you have 6 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The todo description cannot be missing.
+    Please enter a valid 'todo' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The deadline and '/by' descriptions cannot be missing.
+    Please enter a valid 'deadline' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The deadline and '/by' descriptions cannot be missing.
+    Please enter a valid 'deadline' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The substring of the 'event' command cannot be empty.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The event, '/from' and '/to' descriptions cannot be missing.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The '/to' keyword cannot be missing.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The '/from' keyword cannot be missing.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The event, '/from' and '/to' descriptions cannot be missing.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The '/to' keyword cannot be inputted before the '/from' keyword.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The '/to' keyword cannot be inputted before the '/from' keyword.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The '/to' keyword cannot be inputted before the '/from' keyword.
+    Please enter a valid 'event' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    Nice! I've marked this task as done:
+        [T][X] add todo task
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unknown option: faoeih
+    Please enter a valid option.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be deleted cannot be missing from the 'delete' command.
+    Please enter a valid 'delete' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    Nice! I've marked this task as done:
+        [D][X] add deadline task (by: THU 06-Mar-2025)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    A valid integer, which represents the index of the task to be deleted, must be 1 or above
+    and nothing else must be present after the 'delete' word.
+    Please enter a valid 'delete' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Here are the matching tasks in your list:
+    1. [T][ ] CS2113 A level-4 increment
+    2. [E][ ] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be deleted cannot be out of range.
+    Please enter a valid 'delete' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The 'mark' command is valid.
+
+    Nice! I've marked this task as done:
+        [E][X] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be deleted cannot be out of range.
+    Please enter a valid 'delete' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Noted. I have removed this task:
+        [D][X] add deadline task (by: THU 06-Mar-2025)
+    Now you have 5 tasks in the list.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Here are the tasks in your list:
+    1. [T][X] add todo task
+    2. [T][ ] CS2113 A level-4 increment
+    3. [D][ ] Update Text-ui-test (by: THU 06-Mar-2025 8.00pm)
+    4. [E][X] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+    5. [T][ ] GET AN INTERNSHIP!!!
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Unable to find tasks with 'cry' in the task descriptions.
+    If it is due to incorrect spelling, please key in only the relevant words that
+    you are searching for with the correct spelling (case-insensitive).
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The index of the task to be deleted cannot be out of range.
+    Please enter a valid 'delete' command.
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Here are the tasks in your list:
+    1. [T][X] add todo task
+    2. [T][ ] CS2113 A level-4 increment
+    3. [D][ ] Update Text-ui-test (by: THU 06-Mar-2025 8.00pm)
+    4. [E][X] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+    5. [T][ ] GET AN INTERNSHIP!!!
+
+----------------------------------------------------------------------------------------
+    Processing...
+
+    Is there anything else I can do for you?
+
+----------------------------------------------------------------------------------------
+    Please key in one of the following options:
+        list   - to show the list of tasks
+            Example: list
+
+        mark   - to choose a task that you want to mark as done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    mark 1
+
+        unmark - to choose a task that you want to mark as not done
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    unmark 2
+
+        delete - to choose a task that you want to delete from the list
+            Parameters: KEYWORD [POSITIVE INTEGER]
+            Example:    delete 3
+
+        Task type: todo/deadline/event - to add a task to the list
+            Parameters for todo:     KEYWORD [TASK DESCRIPTION]
+            Example:                 todo read book
+
+            Parameters for deadline: KEYWORD [TASK DESCRIPTION] /by [DATE/DATE & TIME]
+            Example:                 deadline return book /by 2023-12-19
+            Example:                 deadline return book /by 2021-11-01 0815
+
+            Parameters for event:    KEYWORD [TASK DESCRIPTION] /from [DATE/DATE & TIME] /to [DATE/DATE & TIME]
+            Example:                 event project meeting /from 2021-03-15 1400 /to 2021-04-02
+
+        find   - to find task(s) with the specified word(s) that you are looking for
+            Parameters: KEYWORD [WORD(S) YOU ARE LOOKING FOR]
+            Example:    find book
+            Example:    find CS2113 Ip
+
+        bye    - to quit
+            Example: bye
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+    Processing...
+
+    The following tasks have been saved into saved_task_arraylist.txt file:
+    1: [T][X] add todo task
+    2: [T][ ] CS2113 A level-4 increment
+    3: [D][ ] Update Text-ui-test (by: THU 06-Mar-2025 8.00pm)
+    4: [E][X] Grinding more CS2113 (from: WED 01-Jan-2025 to: MON 12-May-2025 11.59pm)
+    5: [T][ ] GET AN INTERNSHIP!!!
+
+    Bye. Hope to see you again soon!
