@@ -1,12 +1,9 @@
 package ash.ui;
-import java.io.*;
-import java.util.ArrayList;
-import ash.ui.Parser;
-import ash.ui.Storage;
-import ash.ui.TaskList;
 
 import java.util.Scanner;
-
+/**
+ * The main class for the Ash task management application.
+ */
 public class Ash {
     private static TaskList taskList;
     private static Ui ui;
@@ -14,13 +11,16 @@ public class Ash {
     private static Parser parser;
     public static final String FILE_PATH = "tasks.txt";
 
+    /**
+     * Main entry point for the application.
+     * @param args Command-line arguments (not used).
+     */
     public static void main(String[] args) {
         taskList = new TaskList();
         ui = new Ui();
         storage = new Storage(FILE_PATH);
         storage.loadTasksFromFile(taskList);
         parser = new Parser();
-        storage.loadTasksFromFile(taskList);
         Scanner sc = new Scanner(System.in);
 
         String greeting = ui.getIndent() + "Hello! I'm Ash\n     What can I do for you\n";
@@ -47,6 +47,10 @@ public class Ash {
         }
     }
 
+    /**
+     * Handles user input and executes corresponding actions.
+     * @param input The user input command.
+     */
     private static void handleUserInput(String input) {
         try {
             if (input.startsWith("mark")) {
@@ -76,6 +80,10 @@ public class Ash {
         storage.saveTasksToFile(taskList);
     }
 
+    /**
+     * Marks a task as completed.
+     * @param input The user command containing the task index.
+     */
     public static void handleMark(String input) {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
@@ -86,6 +94,10 @@ public class Ash {
         System.out.println(ui.getBorder());
     }
 
+    /**
+     * Unmarks a completed task.
+     * @param input The user command containing the task index.
+     */
     public static void handleUnmark(String input) {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
@@ -96,12 +108,20 @@ public class Ash {
         System.out.println(ui.getBorder());
     }
 
+    /**
+     * Creates and adds a new ToDo task.
+     * @param input The user command.
+     */
     public static void createToDo(String input) {
         ToDo newTodo = new ToDo(parser.parseToDo(input));
         taskList.addTask(newTodo);
         printTaskAdded(newTodo);
     }
 
+    /**
+     * Creates and adds a new Deadline task.
+     * @param input The user command.
+     */
     public static void createDeadline(String input) {
         String[] temp = parser.parseDeadline(input);
         Deadline newDeadline = new Deadline(temp[0], temp[1]);
@@ -109,6 +129,10 @@ public class Ash {
         printTaskAdded(newDeadline);
     }
 
+    /**
+     * Creates and adds a new Event task.
+     * @param input The user command.
+     */
     public static void createEvent(String input) {
         String[] temp = parser.parseEvent(input);
         Event newEvent = new Event(temp[0], temp[1], temp[2]);
@@ -116,6 +140,10 @@ public class Ash {
         printTaskAdded(newEvent);
     }
 
+    /**
+     * Deletes a task from the task list.
+     * @param input The user command containing the task index.
+     */
     public static void handleDelete(String input) {
         int taskIndex = Integer.parseInt(input.split(" ")[1]) - 1;
         Task task = taskList.getTask(taskIndex);
@@ -126,6 +154,10 @@ public class Ash {
         System.out.println(ui.getBorder());
     }
 
+    /**
+     * Prints a confirmation message after adding a task.
+     * @param task The newly added task.
+     */
     private static void printTaskAdded(Task task) {
         System.out.println(ui.getBorder() + ui.getIndent() + "Got it, I have added this task:");
         System.out.print(ui.getIndent());
@@ -134,6 +166,10 @@ public class Ash {
         System.out.println(ui.getBorder());
     }
 
+    /**
+     * Finds and lists tasks containing a keyword.
+     * @param input The user command containing the keyword.
+     */
     public static void handleFind(String input) {
         String keyword = parser.parseFindKeyword(input);
         try{
@@ -147,44 +183,64 @@ public class Ash {
 }
 
 class Task {
-    boolean completed;
-    String isCompleted;
-    String title;
-    String type;
+    private boolean completed;
+    private String isCompleted;
+    private final String title;
+    private String type;
 
-    Task(String title) {
+    public Task(String title) {
         this.title = title;
         this.completed = false;
         this.isCompleted = "[ ]";
     }
 
-    void printTask() {
+    //getters
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public boolean isCompleted() {
+        return completed;
+    }
+
+    //setters
+
+    public void setType(String type) {
+        this.type = type;
+    }
+
+    public void printTask() {
         System.out.println(type + isCompleted + " " + title);
     }
 
-    void markCompleted() {
+    public void markCompleted() {
         completed = true;
         isCompleted = "[X]";
     }
 
-    void unmarkCompleted() {
+    public void unmarkCompleted() {
         completed = false;
         isCompleted = "[ ]";
     }
 
-    String toFileString() {
+    public String toFileString() {
         return type.replace("[", "").replace("]", "") + "|" + (completed ? "1" : "0") + "|" + title;
     }
 }
 
 class ToDo extends Task {
-    ToDo(String title) {
+    public ToDo(String title) {
         super(title);
-        this.type = "[T]";
+        setType("[T]");
     }
 
     @Override
-    String toFileString() {
+    public String toFileString() {
         return super.toFileString();
     }
 }
@@ -192,41 +248,41 @@ class ToDo extends Task {
 class Deadline extends Task {
     String dueDate;
 
-    Deadline(String title, String dueDate) {
+    public Deadline(String title, String dueDate) {
         super(title);
-        this.type = "[D]";
+        setType("[D]");
         this.dueDate = dueDate;
     }
 
     @Override
-    void printTask() {
-        System.out.println(type + isCompleted + " " + title + " (by: " + dueDate + ")");
+    public void printTask() {
+        System.out.println(getType() + isCompleted() + " " + getTitle() + " (by: " + dueDate + ")");
     }
 
     @Override
-    String toFileString() {
+    public String toFileString() {
         return super.toFileString() + "|" + dueDate;
     }
 }
 
 class Event extends Task {
-    String startTime;
-    String endTime;
+    private final String startTime;
+    private final String endTime;
 
-    Event(String title, String startTime, String endTime) {
+    public Event(String title, String startTime, String endTime) {
         super(title);
-        this.type = "[E]";
+        setType("[E]");
         this.startTime = startTime;
         this.endTime = endTime;
     }
 
     @Override
-    void printTask() {
-        System.out.println(type + isCompleted + " " + title + " (from: " + startTime + " to: " + endTime + ")");
+    public void printTask() {
+        System.out.println(getType() + isCompleted() + " " + getTitle() + " (from: " + startTime + " to: " + endTime + ")");
     }
 
     @Override
-    String toFileString() {
+    public String toFileString() {
         return super.toFileString() + "|" + startTime + "|" + endTime;
     }
 }

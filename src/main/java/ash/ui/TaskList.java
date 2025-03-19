@@ -68,7 +68,7 @@ public class TaskList {
     public void find(String keyword) {
         int index = 1;
         for (Task task : taskList) {
-            if(task.title.contains(keyword)) {
+            if(task.getType().contains(keyword)) {
                 System.out.print("     " + index + ".");
                 task.printTask();
                 index++;

@@ -4,8 +4,8 @@ package ash.ui;
  * Represents the UI elements for displaying messages with indentation and borders.
  */
 public class Ui {
-    private String border = "     ____________________________________________________________\n";
-    private String Indent = "     ";
+    private final String border = "     ____________________________________________________________\n";
+    private final String Indent = "     ";
 
     /**
      * Gets the indentation string.
