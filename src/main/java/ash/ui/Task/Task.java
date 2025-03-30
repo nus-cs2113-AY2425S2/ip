@@ -22,8 +22,8 @@ public class Task {
         return type;
     }
 
-    public boolean isCompleted() {
-        return completed;
+    public String isCompleted() {
+        return isCompleted;
     }
 
     //setters
