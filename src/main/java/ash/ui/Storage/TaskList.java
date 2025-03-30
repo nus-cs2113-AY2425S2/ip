@@ -1,4 +1,6 @@
-package ash.ui;
+package ash.ui.Storage;
+import ash.ui.Task.Task;
+
 import java.util.ArrayList;
 
 /**
@@ -13,7 +15,7 @@ public class TaskList {
      * @param index the index of the task
      * @return the task at the specified index
      */
-    Task getTask(int index) {
+    public Task getTask(int index) {
         return taskList.get(index);
     }
 
@@ -22,7 +24,7 @@ public class TaskList {
      *
      * @param task the task to add
      */
-    void addTask(Task task) {
+    public void addTask(Task task) {
         taskList.add(task);
     }
 
@@ -31,14 +33,14 @@ public class TaskList {
      *
      * @param task the task to delete
      */
-    void deleteTask(Task task) {
+    public void deleteTask(Task task) {
         taskList.remove(task);
     }
 
     /**
      * Prints all tasks in the list.
      */
-    void printList() {
+    public void printList() {
         int index = 1;
         for (Task task : taskList) {
             System.out.print("     " + index + ".");
@@ -52,7 +54,7 @@ public class TaskList {
      *
      * @return the size of the task list
      */
-    int size() {
+    public int size() {
         return taskList.size();
     }
 
