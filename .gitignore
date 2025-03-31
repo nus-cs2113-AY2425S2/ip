@@ -15,3 +15,13 @@ bin/
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
+
+*.class
+
+*.txt
+
+
+
+# Ignore all Gradle caches and generated files
+.gradle/
+*.ser
