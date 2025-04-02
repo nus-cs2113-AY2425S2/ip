@@ -1,26 +1,43 @@
-# Duke project template
+# CorgiManager
 
-This is a project template for a greenfield Java project. It's named after the Java mascot _Duke_. Given below are instructions on how to use it.
+CorgiManager is a simple command-line chatbot application that helps you manage a todo list. You can add tasks, mark or unmark them as done, delete tasks, and  search your list of tasks by keywords. CorgiManager stores your tasks in a local file so your list remains available the next time you run the application.
 
-## Setting up in Intellij
+---
 
-Prerequisites: JDK 17, update Intellij to the most recent version.
+## Features
 
-1. Open Intellij (if you are not in the welcome screen, click `File` > `Close Project` to close the existing project first)
-1. Open the project into Intellij as follows:
-   1. Click `Open`.
-   1. Select the project directory, and click `OK`.
-   1. If there are any further prompts, accept the defaults.
-1. Configure the project to use **JDK 17** (not other versions) as explained in [here](https://www.jetbrains.com/help/idea/sdk.html#set-up-jdk).<br>
-   In the same dialog, set the **Project language level** field to the `SDK default` option.
-1. After that, locate the `src/main/java/Duke.java` file, right-click it, and choose `Run Duke.main()` (if the code editor is showing compile errors, try restarting the IDE). If the setup is correct, you should see something like the below as the output:
-   ```
-   Hello from
-    ____        _        
-   |  _ \ _   _| | _____ 
-   | | | | | | | |/ / _ \
-   | |_| | |_| |   <  __/
-   |____/ \__,_|_|\_\___|
-   ```
+1. **Task Management**
+   - **Add** simple tasks (`todo`), tasks with deadlines (`deadline`), or scheduled events (`event`).
+   - **Mark** tasks as done or **unmark** them if you made a mistake.
+   - **Delete** tasks when they are no longer needed.
+   - **List** all tasks along with their statuses.
 
-**Warning:** Keep the `src\main\java` folder as the root folder for Java files (i.e., don't rename those folders or move Java files to another folder outside of this folder path), as this is the default location some tools (e.g., Gradle) expect to find Java files.
+2. **Search**
+   - **Find** tasks in your list based on keywords.
+
+3. **Local Storage**
+   - Your tasks are saved to a local file `tasks.dat` in a hidden folder named `.corgimanager` in your home directory. CorgiManager automatically loads your tasks upon startup.
+
+**Example command prompts**
+- todo <task_name>: add a task to the list.
+- list: show list of tasks.
+- mark <task_number>: mark a task as done.
+- unmark <task_number>: unmark a task. 
+- deadline <task_name> /by <date>: create a task with a deadline.
+- event <event_name> /from <start_date_time> /to <end_date_time>: create an event.
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Java 17 
+- A terminal or command prompt to run the application.
+
+### Installation
+
+1. **Download** CorgiManager.jar file from v.02 release
+2. Open a terminal where CorgiManager.jar is located, run java -jar CorgiManager.jar
+
+## License
+This project is distributed under no specific license by default. You can add or change the license as you see fit for your own usage or distribution.
