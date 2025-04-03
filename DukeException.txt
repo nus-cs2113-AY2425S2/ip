@@ -1,0 +1,5 @@
+public class exceptions.DukeException extends Exception {
+    public exceptions.DukeException(String message) {
+        super(message);
+    }
+}
