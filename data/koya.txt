@@ -1,0 +1,7 @@
+T | 1 | homework
+T | 0 | cs2113
+T | 0 | homeword
+T | 0 | Assignment
+T | 0 | homework
+D | 0 | homework | Monday
+E | 0 | homework | null | null
