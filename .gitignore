@@ -12,6 +12,14 @@ src/main/resources/docs/
 .DS_Store
 *.iml
 bin/
+*SI_TA_LIN*
+*.class
+classOut*
+data/
+compileRun.bat
+sources.txt
+#ignore vim backupfiles
+*~
 
 /text-ui-test/ACTUAL.TXT
 text-ui-test/EXPECTED-UNIX.TXT
