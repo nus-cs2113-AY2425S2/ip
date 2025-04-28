@@ -1,0 +1,22 @@
+todo read book
+deadline return book /by June 6th
+event project meeting /from Aug 6th 2pm /to 4pm)
+todo join sports club
+todo borrow book
+mark 1
+mark 4
+list
+deadline return book /by Sunday
+event project meeting /from Mon 2pm /to 4pm
+delete 7
+
+todo
+deadline No By
+event No From
+event No To
+mark 8
+unmark 8
+delete 8
+deadline return book /by 2/12/2019 1800
+event keep book /from 2/1/2020 /to 10/1/2020
+bye
