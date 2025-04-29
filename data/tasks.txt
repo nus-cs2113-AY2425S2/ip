@@ -1,0 +1,6 @@
+T|0|jog
+T|0|eat
+D|0|read book|10pm
+E|0|do stuff|5pm|6pm
+E|0|manage things|7pm|8pm
+E|0|take poop|10pm|1020pm
