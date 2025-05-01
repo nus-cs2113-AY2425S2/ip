@@ -1,0 +1,2 @@
+T | 0 | cs2113 tut
+E | 1 | cheer | 6pm | 10pm
