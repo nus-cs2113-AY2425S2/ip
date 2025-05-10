@@ -1,0 +1,9 @@
+todo a
+deadline b/ by 2 pm
+event c/ 1pm/ 1.30pm
+list
+mark 1
+mark 3
+unmark 3
+list
+Bye
