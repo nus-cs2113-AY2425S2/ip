@@ -86,3 +86,6 @@ public class Nary {
         System.out.println("____________________________________________________________");
     }
 }
+
+//javac src/main/java/*.java
+//java -cp src/main/java Nary < text-ui-test/input.txt > text-ui-test/output.txt
