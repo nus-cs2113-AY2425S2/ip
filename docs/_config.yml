@@ -1,0 +1,17 @@
+title: TrashpanBot
+description: >-
+  TrashpanBot is an interactive task list manager.
+  It is able to store tasks of various types and has many functions to aid in managing tasks.
+  It can also save your tasks automatically and reload them.
+repository: hightechtr/ip
+
+# Build Settings
+theme: minima
+markdown: GFM
+plugins:
+  - jekyll-titles-from-headings
+  - jekyll-gfm-admonitions
+titles_from_headings:
+  enabled: true
+  strip_title: true
+  collections: true
