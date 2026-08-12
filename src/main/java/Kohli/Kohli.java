@@ -19,7 +19,7 @@ public class Kohli {
         }
     }
 
-    // Runs the chatbot, processing user commands.
+    // Runs the chatbot, processing user commandss.
     public void run() {
         ui.showWelcome();
         showPossibleErrors();
